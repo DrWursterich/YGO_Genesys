@@ -6,7 +6,7 @@
     "url": "https://ygoprodeck.com/card/a-case-for-k9-14990",
     "archetype": "K9",
     "image": "https://images.ygoprodeck.com/images/cards_small/80181649.jpg",
-    "points": 20
+    "points": 15
   },
   {
     "id": 8949584,
@@ -15,7 +15,7 @@
     "url": "https://ygoprodeck.com/card/a-hero-lives-757",
     "archetype": "Elemental HERO",
     "image": "https://images.ygoprodeck.com/images/cards_small/8949584.jpg",
-    "points": 8
+    "points": 30
   },
   {
     "id": 21044178,
@@ -27,13 +27,31 @@
     "points": 100
   },
   {
+    "id": 30068809,
+    "name": "Adamancipator Mates",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/adamancipator-mates-15767",
+    "archetype": "Adamancipator",
+    "image": "https://images.ygoprodeck.com/images/cards_small/30068809.jpg",
+    "points": 7
+  },
+  {
     "id": 9464441,
     "name": "Adamancipator Risen - Dragite",
     "type": "synchro",
     "url": "https://ygoprodeck.com/card/adamancipator-risen-dragite-10860",
     "archetype": "Adamancipator",
     "image": "https://images.ygoprodeck.com/images/cards_small/9464441.jpg",
-    "points": 20
+    "points": 15
+  },
+  {
+    "id": 89913287,
+    "name": "Adamancipator Risen - Tiamite",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/adamancipator-risen-tiamite-15768",
+    "archetype": "Adamancipator",
+    "image": "https://images.ygoprodeck.com/images/cards_small/89913287.jpg",
+    "points": 10
   },
   {
     "id": 62320425,
@@ -42,7 +60,16 @@
     "url": "https://ygoprodeck.com/card/agido-the-ancient-sentinel-13181",
     "archetype": "Exchange of the Spirit",
     "image": "https://images.ygoprodeck.com/images/cards_small/62320425.jpg",
-    "points": 50
+    "points": 33
+  },
+  {
+    "id": 84288367,
+    "name": "Aiwass, Divine Spirit of the Law",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/aiwass-divine-spirit-of-the-law-15684",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/84288367.jpg",
+    "points": 2
   },
   {
     "id": 87746184,
@@ -63,13 +90,31 @@
     "points": 33
   },
   {
+    "id": 57294268,
+    "name": "Aleister the Reminiscent",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/aleister-the-reminiscent-15686",
+    "archetype": "Aleister",
+    "image": "https://images.ygoprodeck.com/images/cards_small/57294268.jpg",
+    "points": 4
+  },
+  {
+    "id": 4881365,
+    "name": "Alligator's Dragon Knight",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/alligator-s-dragon-knight-15751",
+    "archetype": "Dark Time Wizard",
+    "image": "https://images.ygoprodeck.com/images/cards_small/4881365.jpg",
+    "points": 3
+  },
+  {
     "id": 1475311,
     "name": "Allure of Darkness",
     "type": "spell",
     "url": "https://ygoprodeck.com/card/allure-of-darkness-127",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/1475311.jpg",
-    "points": 5
+    "points": 3
   },
   {
     "id": 8233522,
@@ -90,6 +135,15 @@
     "points": 0
   },
   {
+    "id": 32181268,
+    "name": "Amano-Iwato",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/amano-iwato-8585",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/32181268.jpg",
+    "points": 20
+  },
+  {
     "id": 13332685,
     "name": "Ame no Habakiri no Mitsurugi",
     "type": "ritual",
@@ -97,6 +151,15 @@
     "archetype": "Mitsurugi",
     "image": "https://images.ygoprodeck.com/images/cards_small/13332685.jpg",
     "points": 100
+  },
+  {
+    "id": 19899073,
+    "name": "Ame no Murakumo no Mitsurugi",
+    "type": "ritual",
+    "url": "https://ygoprodeck.com/card/ame-no-murakumo-no-mitsurugi-14827",
+    "archetype": "Mitsurugi",
+    "image": "https://images.ygoprodeck.com/images/cards_small/19899073.jpg",
+    "points": 51
   },
   {
     "id": 98287529,
@@ -114,7 +177,7 @@
     "url": "https://ygoprodeck.com/card/ancient-gear-advance-14294",
     "archetype": "Ancient Gear",
     "image": "https://images.ygoprodeck.com/images/cards_small/4064925.jpg",
-    "points": 33
+    "points": 20
   },
   {
     "id": 32762201,
@@ -123,7 +186,7 @@
     "url": "https://ygoprodeck.com/card/ancient-gear-statue-14565",
     "archetype": "Ancient Gear",
     "image": "https://images.ygoprodeck.com/images/cards_small/32762201.jpg",
-    "points": 33
+    "points": 20
   },
   {
     "id": 47594939,
@@ -142,6 +205,60 @@
     "archetype": "Fairy",
     "image": "https://images.ygoprodeck.com/images/cards_small/56784842.jpg",
     "points": 100
+  },
+  {
+    "id": 28904860,
+    "name": "Angelechy Bastion",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/angelechy-bastion-15803",
+    "archetype": "Angelechy",
+    "image": "https://images.ygoprodeck.com/images/cards_small/28904860.jpg",
+    "points": 11
+  },
+  {
+    "id": 50284408,
+    "name": "Angelechy Castellan",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/angelechy-castellan-15979",
+    "archetype": "Angelechy",
+    "image": "https://images.ygoprodeck.com/images/cards_small/50284408.jpg",
+    "points": 10
+  },
+  {
+    "id": 55393975,
+    "name": "Angelechy Destrier",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/angelechy-destrier-15807",
+    "archetype": "Angelechy",
+    "image": "https://images.ygoprodeck.com/images/cards_small/55393975.jpg",
+    "points": 11
+  },
+  {
+    "id": 86457955,
+    "name": "Angelechy Opposition",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/angelechy-opposition-15983",
+    "archetype": "Angelechy",
+    "image": "https://images.ygoprodeck.com/images/cards_small/86457955.jpg",
+    "points": 11
+  },
+  {
+    "id": 17782288,
+    "name": "Angelechy Problem",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/angelechy-problem-15799",
+    "archetype": "Angelechy",
+    "image": "https://images.ygoprodeck.com/images/cards_small/17782288.jpg",
+    "points": 40
+  },
+  {
+    "id": 72921536,
+    "name": "Animimicat",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/animimicat-15655",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/72921536.jpg",
+    "points": 11
   },
   {
     "id": 58921041,
@@ -177,7 +294,7 @@
     "url": "https://ygoprodeck.com/card/archfiend-s-usurpation-15498",
     "archetype": "Archfiend",
     "image": "https://images.ygoprodeck.com/images/cards_small/82997779.jpg",
-    "points": 3
+    "points": 5
   },
   {
     "id": 59509952,
@@ -207,13 +324,31 @@
     "points": 100
   },
   {
+    "id": 61775475,
+    "name": "Arms of Genex Return Zero",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/arms-of-genex-return-zero-14240",
+    "archetype": "Genex",
+    "image": "https://images.ygoprodeck.com/images/cards_small/61775475.jpg",
+    "points": 5
+  },
+  {
+    "id": 37279096,
+    "name": "Ars Magna \"Citrinitas\"",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/ars-magna-citrinitas-15831",
+    "archetype": "Ars Magna",
+    "image": "https://images.ygoprodeck.com/images/cards_small/37279096.jpg",
+    "points": 10
+  },
+  {
     "id": 34267821,
     "name": "Artifact Lancea",
     "type": "effect",
     "url": "https://ygoprodeck.com/card/artifact-lancea-2911",
     "archetype": "Artifact",
     "image": "https://images.ygoprodeck.com/images/cards_small/34267821.jpg",
-    "points": 1
+    "points": 2
   },
   {
     "id": 85103922,
@@ -249,7 +384,7 @@
     "url": "https://ygoprodeck.com/card/artmage-impasto-recapture-15462",
     "archetype": "Artmage",
     "image": "https://images.ygoprodeck.com/images/cards_small/44654994.jpg",
-    "points": 10
+    "points": 11
   },
   {
     "id": 74631897,
@@ -258,7 +393,7 @@
     "url": "https://ygoprodeck.com/card/artmage-non-finito-15366",
     "archetype": "Artmage",
     "image": "https://images.ygoprodeck.com/images/cards_small/74631897.jpg",
-    "points": 15
+    "points": 33
   },
   {
     "id": 1122030,
@@ -267,24 +402,42 @@
     "url": "https://ygoprodeck.com/card/artmage-vandalism-assault-15050",
     "archetype": "Artmage",
     "image": "https://images.ygoprodeck.com/images/cards_small/1122030.jpg",
-    "points": 3
-  },
-  {
-    "id": 74011784,
-    "name": "Artmage Varnish -Alteration-",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/artmage-varnish-alteration-15047",
-    "archetype": "Artmage",
-    "image": "https://images.ygoprodeck.com/images/cards_small/74011784.jpg",
-    "points": 3
+    "points": 5
   },
   {
     "id": 14558127,
     "name": "Ash Blossom & Joyous Spring",
     "type": "effect",
     "url": "https://ygoprodeck.com/card/ash-blossom-joyous-spring-8554",
-    "archetype": null,
+    "archetype": "Yo-kai Girl",
     "image": "https://images.ygoprodeck.com/images/cards_small/14558127.jpg",
+    "points": 18
+  },
+  {
+    "id": 37839434,
+    "name": "Ashtra's Domain",
+    "type": "trap",
+    "url": "https://ygoprodeck.com/card/ashtra-s-domain-15785",
+    "archetype": "Ashtra",
+    "image": "https://images.ygoprodeck.com/images/cards_small/37839434.jpg",
+    "points": 2
+  },
+  {
+    "id": 2906939,
+    "name": "Ashtrashen - Gate to the Worlds Beyond",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/ashtrashen-gate-to-the-worlds-beyond-15788",
+    "archetype": "Ashtra",
+    "image": "https://images.ygoprodeck.com/images/cards_small/2906939.jpg",
+    "points": 7
+  },
+  {
+    "id": 31114334,
+    "name": "Assault Blackwing - Kusanagi the Gathering Storm",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/assault-blackwing-kusanagi-the-gathering-storm-15572",
+    "archetype": "Assault Blackwing",
+    "image": "https://images.ygoprodeck.com/images/cards_small/31114334.jpg",
     "points": 20
   },
   {
@@ -312,7 +465,7 @@
     "url": "https://ygoprodeck.com/card/atlantean-dragoons-6246",
     "archetype": "Atlantean",
     "image": "https://images.ygoprodeck.com/images/cards_small/74311226.jpg",
-    "points": 40
+    "points": 13
   },
   {
     "id": 46396218,
@@ -321,7 +474,7 @@
     "url": "https://ygoprodeck.com/card/azamina-ilia-silvia-14579",
     "archetype": "Azamina",
     "image": "https://images.ygoprodeck.com/images/cards_small/46396218.jpg",
-    "points": 20
+    "points": 33
   },
   {
     "id": 73391962,
@@ -330,7 +483,7 @@
     "url": "https://ygoprodeck.com/card/azamina-mu-rcielago-14577",
     "archetype": "Azamina",
     "image": "https://images.ygoprodeck.com/images/cards_small/73391962.jpg",
-    "points": 33
+    "points": 15
   },
   {
     "id": 440556,
@@ -351,13 +504,22 @@
     "points": 51
   },
   {
+    "id": 39513225,
+    "name": "Barian's Seventh Untopia",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/barian-s-seventh-untopia-15846",
+    "archetype": "Barian's",
+    "image": "https://images.ygoprodeck.com/images/cards_small/39513225.jpg",
+    "points": 33
+  },
+  {
     "id": 84815190,
     "name": "Baronne de Fleur",
     "type": "synchro",
     "url": "https://ygoprodeck.com/card/baronne-de-fleur-12210",
     "archetype": "Fleur",
     "image": "https://images.ygoprodeck.com/images/cards_small/84815190.jpg",
-    "points": 80
+    "points": 50
   },
   {
     "id": 98477480,
@@ -366,7 +528,7 @@
     "url": "https://ygoprodeck.com/card/barrier-of-the-voiceless-voice-14141",
     "archetype": "Voiceless Voice",
     "image": "https://images.ygoprodeck.com/images/cards_small/98477480.jpg",
-    "points": 15
+    "points": 11
   },
   {
     "id": 84478195,
@@ -423,6 +585,15 @@
     "points": 70
   },
   {
+    "id": 46804536,
+    "name": "Battlin' Boxer King Dempsey",
+    "type": "xyz",
+    "url": "https://ygoprodeck.com/card/battlin-boxer-king-dempsey-13837",
+    "archetype": "Battlin' Boxer",
+    "image": "https://images.ygoprodeck.com/images/cards_small/46804536.jpg",
+    "points": 23
+  },
+  {
     "id": 27552504,
     "name": "Beatrice, Lady of the Eternal",
     "type": "xyz",
@@ -447,7 +618,16 @@
     "url": "https://ygoprodeck.com/card/big-welcome-labrynth-13552",
     "archetype": "Labrynth",
     "image": "https://images.ygoprodeck.com/images/cards_small/92714517.jpg",
-    "points": 15
+    "points": 13
+  },
+  {
+    "id": 98684220,
+    "name": "Black Chaos",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/black-chaos-15560",
+    "archetype": "Light and Darkness Ritual",
+    "image": "https://images.ygoprodeck.com/images/cards_small/98684220.jpg",
+    "points": 20
   },
   {
     "id": 71645242,
@@ -477,31 +657,13 @@
     "points": 1
   },
   {
-    "id": 10602628,
-    "name": "Blackwing - Boreastorm the Wicked Wind",
-    "type": "synchro",
-    "url": "https://ygoprodeck.com/card/blackwing-boreastorm-the-wicked-wind-13276",
-    "archetype": "Blackwing",
-    "image": "https://images.ygoprodeck.com/images/cards_small/10602628.jpg",
-    "points": 15
-  },
-  {
     "id": 14785765,
     "name": "Blackwing - Zephyros the Elite",
     "type": "effect",
     "url": "https://ygoprodeck.com/card/blackwing-zephyros-the-elite-1269",
     "archetype": "Blackwing",
     "image": "https://images.ygoprodeck.com/images/cards_small/14785765.jpg",
-    "points": 13
-  },
-  {
-    "id": 53804307,
-    "name": "Blaster, Dragon Ruler of Infernos",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/blaster-dragon-ruler-of-infernos-4582",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/53804307.jpg",
-    "points": 5
+    "points": 1
   },
   {
     "id": 6602300,
@@ -519,6 +681,33 @@
     "url": "https://ygoprodeck.com/card/blazing-cartesia-the-virtuous-13373",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/95515789.jpg",
+    "points": 5
+  },
+  {
+    "id": 64049762,
+    "name": "Blitzclique - Breakaway",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/blitzclique-breakaway-15604",
+    "archetype": "Blitzclique",
+    "image": "https://images.ygoprodeck.com/images/cards_small/64049762.jpg",
+    "points": 7
+  },
+  {
+    "id": 30945251,
+    "name": "Blitzclique Overvolt",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/blitzclique-overvolt-15834",
+    "archetype": "Blitzclique",
+    "image": "https://images.ygoprodeck.com/images/cards_small/30945251.jpg",
+    "points": 5
+  },
+  {
+    "id": 51706604,
+    "name": "Blizzard",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/blizzard-11027",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/51706604.jpg",
     "points": 3
   },
   {
@@ -529,6 +718,15 @@
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/94689206.jpg",
     "points": 33
+  },
+  {
+    "id": 71808988,
+    "name": "Blue-Eyes Toon Ultimate Dragon",
+    "type": "fusion",
+    "url": "https://ygoprodeck.com/card/blue-eyes-toon-ultimate-dragon-15653",
+    "archetype": "Blue-Eyes",
+    "image": "https://images.ygoprodeck.com/images/cards_small/71808988.jpg",
+    "points": 20
   },
   {
     "id": 85106525,
@@ -564,7 +762,7 @@
     "url": "https://ygoprodeck.com/card/book-of-moon-1206",
     "archetype": "Book of",
     "image": "https://images.ygoprodeck.com/images/cards_small/14087893.jpg",
-    "points": 3
+    "points": 1
   },
   {
     "id": 29401950,
@@ -574,15 +772,6 @@
     "archetype": "Hole",
     "image": "https://images.ygoprodeck.com/images/cards_small/29401950.jpg",
     "points": 0
-  },
-  {
-    "id": 85668449,
-    "name": "Brain Research Lab",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/brain-research-lab-7178",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/85668449.jpg",
-    "points": 100
   },
   {
     "id": 6560411,
@@ -663,7 +852,7 @@
     "url": "https://ygoprodeck.com/card/bystial-baldrake-13519",
     "archetype": "Bystial",
     "image": "https://images.ygoprodeck.com/images/cards_small/72656408.jpg",
-    "points": 30
+    "points": 10
   },
   {
     "id": 27572350,
@@ -681,7 +870,7 @@
     "url": "https://ygoprodeck.com/card/bystial-druiswurm-13360",
     "archetype": "Bystial",
     "image": "https://images.ygoprodeck.com/images/cards_small/6637331.jpg",
-    "points": 30
+    "points": 8
   },
   {
     "id": 33854624,
@@ -690,7 +879,7 @@
     "url": "https://ygoprodeck.com/card/bystial-magnamhut-13361",
     "archetype": "Bystial",
     "image": "https://images.ygoprodeck.com/images/cards_small/33854624.jpg",
-    "points": 33
+    "points": 18
   },
   {
     "id": 60242223,
@@ -699,7 +888,16 @@
     "url": "https://ygoprodeck.com/card/bystial-saronir-13362",
     "archetype": "Bystial",
     "image": "https://images.ygoprodeck.com/images/cards_small/60242223.jpg",
-    "points": 20
+    "points": 10
+  },
+  {
+    "id": 50251045,
+    "name": "Calamity of the Sacred Beasts - Hamon, Lord of Striking Thunder",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/calamity-of-the-sacred-beasts-hamon-lord-of-striking-thunder-15602",
+    "archetype": "Phantasm",
+    "image": "https://images.ygoprodeck.com/images/cards_small/50251045.jpg",
+    "points": 11
   },
   {
     "id": 24224830,
@@ -717,16 +915,7 @@
     "url": "https://ygoprodeck.com/card/card-destruction-6117",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/72892473.jpg",
-    "points": 40
-  },
-  {
-    "id": 59750328,
-    "name": "Card of Demise",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/card-of-demise-5075",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/59750328.jpg",
-    "points": 40
+    "points": 33
   },
   {
     "id": 57953380,
@@ -735,7 +924,7 @@
     "url": "https://ygoprodeck.com/card/card-of-safe-return-4932",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/57953380.jpg",
-    "points": 33
+    "points": 10
   },
   {
     "id": 95727991,
@@ -753,7 +942,7 @@
     "url": "https://ygoprodeck.com/card/celestial-observatory-9421",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/67378104.jpg",
-    "points": 5
+    "points": 3
   },
   {
     "id": 71858682,
@@ -762,25 +951,7 @@
     "url": "https://ygoprodeck.com/card/centur-ion-auxila-14356",
     "archetype": "Centur-Ion",
     "image": "https://images.ygoprodeck.com/images/cards_small/71858682.jpg",
-    "points": 33
-  },
-  {
-    "id": 15005145,
-    "name": "Centur-Ion Primera",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/centur-ion-primera-14123",
-    "archetype": "Centur-Ion",
-    "image": "https://images.ygoprodeck.com/images/cards_small/15005145.jpg",
-    "points": 2
-  },
-  {
-    "id": 42493140,
-    "name": "Centur-Ion Trudea",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/centur-ion-trudea-14124",
-    "archetype": "Centur-Ion",
-    "image": "https://images.ygoprodeck.com/images/cards_small/42493140.jpg",
-    "points": 1
+    "points": 15
   },
   {
     "id": 91623717,
@@ -789,7 +960,7 @@
     "url": "https://ygoprodeck.com/card/chain-strike-7641",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/91623717.jpg",
-    "points": 50
+    "points": 10
   },
   {
     "id": 4031928,
@@ -798,7 +969,7 @@
     "url": "https://ygoprodeck.com/card/change-of-heart-359",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/4031928.jpg",
-    "points": 3
+    "points": 1
   },
   {
     "id": 19048328,
@@ -816,7 +987,7 @@
     "url": "https://ygoprodeck.com/card/chaos-angel-13700",
     "archetype": "Chaos",
     "image": "https://images.ygoprodeck.com/images/cards_small/22850702.jpg",
-    "points": 20
+    "points": 15
   },
   {
     "id": 97940434,
@@ -834,7 +1005,7 @@
     "url": "https://ygoprodeck.com/card/chaos-ruler-the-chaotic-magical-dragon-11105",
     "archetype": "Chaos",
     "image": "https://images.ygoprodeck.com/images/cards_small/3040496.jpg",
-    "points": 50
+    "points": 40
   },
   {
     "id": 99266988,
@@ -843,7 +1014,16 @@
     "url": "https://ygoprodeck.com/card/chaos-space-11212",
     "archetype": "Chaos",
     "image": "https://images.ygoprodeck.com/images/cards_small/99266988.jpg",
-    "points": 13
+    "points": 11
+  },
+  {
+    "id": 24780790,
+    "name": "Chaospawn Bishop",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/chaospawn-bishop-15985",
+    "archetype": "Chaos",
+    "image": "https://images.ygoprodeck.com/images/cards_small/24780790.jpg",
+    "points": 7
   },
   {
     "id": 94886282,
@@ -852,7 +1032,7 @@
     "url": "https://ygoprodeck.com/card/charge-of-the-light-brigade-7897",
     "archetype": "Lightsworn",
     "image": "https://images.ygoprodeck.com/images/cards_small/94886282.jpg",
-    "points": 25
+    "points": 13
   },
   {
     "id": 67616300,
@@ -864,13 +1044,31 @@
     "points": 10
   },
   {
+    "id": 1769875,
+    "name": "Chimera the King of Phantom Beasts",
+    "type": "fusion",
+    "url": "https://ygoprodeck.com/card/chimera-the-king-of-phantom-beasts-13874",
+    "archetype": "Chimera",
+    "image": "https://images.ygoprodeck.com/images/cards_small/1769875.jpg",
+    "points": 11
+  },
+  {
     "id": 2609443,
     "name": "Chronomaly Vimana",
     "type": "xyz",
     "url": "https://ygoprodeck.com/card/chronomaly-vimana-12172",
     "archetype": "Chronomaly",
     "image": "https://images.ygoprodeck.com/images/cards_small/2609443.jpg",
-    "points": 10
+    "points": 11
+  },
+  {
+    "id": 75934716,
+    "name": "Cielo, the Veil of Raise Moon",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/cielo-the-veil-of-raise-moon-15913",
+    "archetype": "Raise Moon",
+    "image": "https://images.ygoprodeck.com/images/cards_small/75934716.jpg",
+    "points": 7
   },
   {
     "id": 84797028,
@@ -942,7 +1140,7 @@
     "url": "https://ygoprodeck.com/card/conduction-warrior-linear-magnum-plus-minus-15318",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/44839512.jpg",
-    "points": 6
+    "points": 15
   },
   {
     "id": 17375316,
@@ -951,7 +1149,16 @@
     "url": "https://ygoprodeck.com/card/confiscation-1504",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/17375316.jpg",
-    "points": 100
+    "points": 40
+  },
+  {
+    "id": 33302589,
+    "name": "Constellar Castor",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/constellar-castor-15404",
+    "archetype": "Constellar",
+    "image": "https://images.ygoprodeck.com/images/cards_small/33302589.jpg",
+    "points": 6
   },
   {
     "id": 10125011,
@@ -970,6 +1177,15 @@
     "archetype": "\"C\"",
     "image": "https://images.ygoprodeck.com/images/cards_small/87170768.jpg",
     "points": 100
+  },
+  {
+    "id": 23204029,
+    "name": "Contrast HERO Chaos",
+    "type": "fusion",
+    "url": "https://ygoprodeck.com/card/contrast-hero-chaos-1995",
+    "archetype": "Elemental HERO",
+    "image": "https://images.ygoprodeck.com/images/cards_small/23204029.jpg",
+    "points": 22
   },
   {
     "id": 92565383,
@@ -999,6 +1215,15 @@
     "points": 1
   },
   {
+    "id": 58916810,
+    "name": "Crackle Blitzclique",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/crackle-blitzclique-15612",
+    "archetype": "Blitzclique",
+    "image": "https://images.ygoprodeck.com/images/cards_small/58916810.jpg",
+    "points": 7
+  },
+  {
     "id": 31036355,
     "name": "Creature Swap",
     "type": "spell",
@@ -1026,6 +1251,15 @@
     "points": 80
   },
   {
+    "id": 29053656,
+    "name": "Crimson Dragon Quetzalcoatl",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/crimson-dragon-quetzalcoatl-15637",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/29053656.jpg",
+    "points": 20
+  },
+  {
     "id": 65681983,
     "name": "Crossout Designator",
     "type": "spell",
@@ -1033,6 +1267,15 @@
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/65681983.jpg",
     "points": 20
+  },
+  {
+    "id": 50954680,
+    "name": "Crystal Wing Synchro Dragon",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/crystal-wing-synchro-dragon-4340",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/50954680.jpg",
+    "points": 13
   },
   {
     "id": 31552317,
@@ -1050,16 +1293,7 @@
     "url": "https://ygoprodeck.com/card/crystron-sulfador-14721",
     "archetype": "Crystron",
     "image": "https://images.ygoprodeck.com/images/cards_small/25865565.jpg",
-    "points": 3
-  },
-  {
-    "id": 3422200,
-    "name": "Crystron Sulfefnir",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/crystron-sulfefnir-304",
-    "archetype": "Crystron",
-    "image": "https://images.ygoprodeck.com/images/cards_small/3422200.jpg",
-    "points": 2
+    "points": 1
   },
   {
     "id": 99471856,
@@ -1071,6 +1305,15 @@
     "points": 2
   },
   {
+    "id": 21915012,
+    "name": "Cupid Pitch",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/cupid-pitch-12492",
+    "archetype": "Cupid",
+    "image": "https://images.ygoprodeck.com/images/cards_small/21915012.jpg",
+    "points": 15
+  },
+  {
     "id": 3685372,
     "name": "CXyz Gimmick Puppet Fanatix Machinix",
     "type": "xyz",
@@ -1080,13 +1323,22 @@
     "points": 100
   },
   {
+    "id": 79791695,
+    "name": "CXyz Hope Chaos Barian Dragon",
+    "type": "xyz",
+    "url": "https://ygoprodeck.com/card/cxyz-hope-chaos-barian-dragon-15863",
+    "archetype": "Xyz",
+    "image": "https://images.ygoprodeck.com/images/cards_small/79791695.jpg",
+    "points": 100
+  },
+  {
     "id": 77235086,
     "name": "Cyber Angel Benten",
     "type": "ritual",
     "url": "https://ygoprodeck.com/card/cyber-angel-benten-6499",
     "archetype": "Cyber Angel",
     "image": "https://images.ygoprodeck.com/images/cards_small/77235086.jpg",
-    "points": 40
+    "points": 13
   },
   {
     "id": 10443958,
@@ -1095,15 +1347,6 @@
     "url": "https://ygoprodeck.com/card/cyber-dragon-infinity-904",
     "archetype": "Cyber Dragon",
     "image": "https://images.ygoprodeck.com/images/cards_small/10443958.jpg",
-    "points": 20
-  },
-  {
-    "id": 34124316,
-    "name": "Cyber Jar",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/cyber-jar-2900",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/34124316.jpg",
     "points": 33
   },
   {
@@ -1113,7 +1356,7 @@
     "url": "https://ygoprodeck.com/card/cyber-stein-5797",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/69015963.jpg",
-    "points": 27
+    "points": 50
   },
   {
     "id": 24508238,
@@ -1149,7 +1392,7 @@
     "url": "https://ygoprodeck.com/card/d-d-d-wave-high-king-caesar-8776",
     "archetype": "D/D",
     "image": "https://images.ygoprodeck.com/images/cards_small/79559912.jpg",
-    "points": 20
+    "points": 33
   },
   {
     "id": 581014,
@@ -1185,7 +1428,7 @@
     "url": "https://ygoprodeck.com/card/danger-dogman-9814",
     "archetype": "Danger!",
     "image": "https://images.ygoprodeck.com/images/cards_small/26302107.jpg",
-    "points": 3
+    "points": 1
   },
   {
     "id": 52350806,
@@ -1203,7 +1446,7 @@
     "url": "https://ygoprodeck.com/card/danger-nessie-9629",
     "archetype": "Danger!",
     "image": "https://images.ygoprodeck.com/images/cards_small/70711847.jpg",
-    "points": 7
+    "points": 5
   },
   {
     "id": 83518674,
@@ -1212,7 +1455,7 @@
     "url": "https://ygoprodeck.com/card/danger-ogopogo-10124",
     "archetype": "Danger!",
     "image": "https://images.ygoprodeck.com/images/cards_small/83518674.jpg",
-    "points": 3
+    "points": 1
   },
   {
     "id": 90807199,
@@ -1230,7 +1473,7 @@
     "url": "https://ygoprodeck.com/card/danger-jackalope-9630",
     "archetype": "Danger!",
     "image": "https://images.ygoprodeck.com/images/cards_small/43694650.jpg",
-    "points": 7
+    "points": 5
   },
   {
     "id": 99745551,
@@ -1240,6 +1483,24 @@
     "archetype": "Danger!",
     "image": "https://images.ygoprodeck.com/images/cards_small/99745551.jpg",
     "points": 7
+  },
+  {
+    "id": 64626565,
+    "name": "Dark Ceruvim Irisfil",
+    "type": "xyz",
+    "url": "https://ygoprodeck.com/card/dark-ceruvim-irisfil-15499",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/64626565.jpg",
+    "points": 3
+  },
+  {
+    "id": 4663194,
+    "name": "Dark City at Midnight",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/dark-city-at-midnight-15754",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/4663194.jpg",
+    "points": 4
   },
   {
     "id": 29436665,
@@ -1260,13 +1521,40 @@
     "points": 1
   },
   {
+    "id": 41350417,
+    "name": "Dark Magical Curtain",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/dark-magical-curtain-15566",
+    "archetype": "Prophecy",
+    "image": "https://images.ygoprodeck.com/images/cards_small/41350417.jpg",
+    "points": 30
+  },
+  {
+    "id": 2501624,
+    "name": "Dark Magician Girl the Magician's Apprentice",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/dark-magician-girl-the-magician-s-apprentice-14883",
+    "archetype": "Dark Magician",
+    "image": "https://images.ygoprodeck.com/images/cards_small/2501624.jpg",
+    "points": 15
+  },
+  {
     "id": 59400890,
     "name": "Dark Magician of Destruction",
     "type": "fusion",
     "url": "https://ygoprodeck.com/card/dark-magician-of-destruction-15108",
     "archetype": "Magician",
     "image": "https://images.ygoprodeck.com/images/cards_small/59400890.jpg",
-    "points": 15
+    "points": 40
+  },
+  {
+    "id": 90091224,
+    "name": "Dark Rebellion Xyz Dragon, Four Heavenly Dragons",
+    "type": "xyz",
+    "url": "https://ygoprodeck.com/card/dark-rebellion-xyz-dragon-four-heavenly-dragons-15626",
+    "archetype": "Phantom Knights",
+    "image": "https://images.ygoprodeck.com/images/cards_small/90091224.jpg",
+    "points": 80
   },
   {
     "id": 54693926,
@@ -1276,6 +1564,15 @@
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/54693926.jpg",
     "points": 2
+  },
+  {
+    "id": 40235813,
+    "name": "Dark Time Wizard",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/dark-time-wizard-15743",
+    "archetype": "Magician",
+    "image": "https://images.ygoprodeck.com/images/cards_small/40235813.jpg",
+    "points": 5
   },
   {
     "id": 76672730,
@@ -1329,7 +1626,7 @@
     "url": "https://ygoprodeck.com/card/deception-of-the-sinful-spoils-14584",
     "archetype": "Sinful Spoils",
     "image": "https://images.ygoprodeck.com/images/cards_small/66328392.jpg",
-    "points": 40
+    "points": 20
   },
   {
     "id": 1149109,
@@ -1350,13 +1647,22 @@
     "points": 12
   },
   {
+    "id": 67886895,
+    "name": "Deep-Eyes White Dragon, the Blue Abyss",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/deep-eyes-white-dragon-the-blue-abyss-15640",
+    "archetype": "Blue-Eyes",
+    "image": "https://images.ygoprodeck.com/images/cards_small/67886895.jpg",
+    "points": 15
+  },
+  {
     "id": 44763025,
     "name": "Delinquent Duo",
     "type": "spell",
     "url": "https://ygoprodeck.com/card/delinquent-duo-3811",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/44763025.jpg",
-    "points": 100
+    "points": 50
   },
   {
     "id": 48934760,
@@ -1366,6 +1672,15 @@
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/48934760.jpg",
     "points": 1
+  },
+  {
+    "id": 26364381,
+    "name": "Demiurge Ema",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/demiurge-ema-15623",
+    "archetype": "Fan-Made Cards",
+    "image": "https://images.ygoprodeck.com/images/cards_small/26364381.jpg",
+    "points": 33
   },
   {
     "id": 65536818,
@@ -1386,13 +1701,49 @@
     "points": 20
   },
   {
+    "id": 26964762,
+    "name": "Destiny HERO - Dark Angel",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/destiny-hero-dark-angel-2309",
+    "archetype": "Destiny HERO",
+    "image": "https://images.ygoprodeck.com/images/cards_small/26964762.jpg",
+    "points": 100
+  },
+  {
+    "id": 25158975,
+    "name": "Destiny HERO - Destro-Dogma",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/destiny-hero-destro-dogma-15755",
+    "archetype": "Destiny HERO",
+    "image": "https://images.ygoprodeck.com/images/cards_small/25158975.jpg",
+    "points": 10
+  },
+  {
     "id": 60461804,
     "name": "Destiny HERO - Destroyer Phoenix Enforcer",
     "type": "fusion",
     "url": "https://ygoprodeck.com/card/destiny-hero-destroyer-phoenix-enforcer-12478",
     "archetype": "Destiny HERO",
     "image": "https://images.ygoprodeck.com/images/cards_small/60461804.jpg",
-    "points": 20
+    "points": 4
+  },
+  {
+    "id": 62542673,
+    "name": "Destiny HERO - Doom Overlord",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/destiny-hero-doom-overlord-15756",
+    "archetype": "Destiny HERO",
+    "image": "https://images.ygoprodeck.com/images/cards_small/62542673.jpg",
+    "points": 4
+  },
+  {
+    "id": 54641720,
+    "name": "Destiny HERO - Dreadnought Master",
+    "type": "fusion",
+    "url": "https://ygoprodeck.com/card/destiny-hero-dreadnought-master-15757",
+    "archetype": "Destiny HERO",
+    "image": "https://images.ygoprodeck.com/images/cards_small/54641720.jpg",
+    "points": 15
   },
   {
     "id": 83965310,
@@ -1419,7 +1770,7 @@
     "url": "https://ygoprodeck.com/card/diabell-queen-of-the-white-forest-14415",
     "archetype": "White Forest",
     "image": "https://images.ygoprodeck.com/images/cards_small/14307929.jpg",
-    "points": 25
+    "points": 33
   },
   {
     "id": 72270339,
@@ -1428,7 +1779,7 @@
     "url": "https://ygoprodeck.com/card/diabellstar-the-black-witch-14025",
     "archetype": "Diabellstar",
     "image": "https://images.ygoprodeck.com/images/cards_small/72270339.jpg",
-    "points": 20
+    "points": 15
   },
   {
     "id": 31849106,
@@ -1446,7 +1797,7 @@
     "url": "https://ygoprodeck.com/card/dimension-fusion-2029",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/23557835.jpg",
-    "points": 40
+    "points": 20
   },
   {
     "id": 91800273,
@@ -1518,7 +1869,7 @@
     "url": "https://ygoprodeck.com/card/dinowrestler-pankratops-9666",
     "archetype": "Dinowrestler",
     "image": "https://images.ygoprodeck.com/images/cards_small/82385847.jpg",
-    "points": 5
+    "points": 1
   },
   {
     "id": 90448279,
@@ -1527,7 +1878,7 @@
     "url": "https://ygoprodeck.com/card/divine-arsenal-aa-zeus-sky-thunder-11379",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/90448279.jpg",
-    "points": 20
+    "points": 15
   },
   {
     "id": 92919429,
@@ -1620,6 +1971,15 @@
     "points": 10
   },
   {
+    "id": 42091632,
+    "name": "Dominus Spiral",
+    "type": "trap",
+    "url": "https://ygoprodeck.com/card/dominus-spiral-15184",
+    "archetype": "Dominus",
+    "image": "https://images.ygoprodeck.com/images/cards_small/42091632.jpg",
+    "points": 5
+  },
+  {
     "id": 65848113,
     "name": "DoomZ XIII Over - Graflareio",
     "type": "xyz",
@@ -1662,7 +2022,7 @@
     "url": "https://ygoprodeck.com/card/dracotail-flame-14985",
     "archetype": "Dracotail",
     "image": "https://images.ygoprodeck.com/images/cards_small/5431722.jpg",
-    "points": 3
+    "points": 11
   },
   {
     "id": 7375867,
@@ -1692,49 +2052,13 @@
     "points": 100
   },
   {
-    "id": 63295720,
-    "name": "Dragon's Light and Darkness",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/dragon-s-light-and-darkness-14455",
-    "archetype": "Light and Darkness Dragon",
-    "image": "https://images.ygoprodeck.com/images/cards_small/63295720.jpg",
-    "points": 1
-  },
-  {
     "id": 85442146,
     "name": "Dragon's Mind",
     "type": "trap",
     "url": "https://ygoprodeck.com/card/dragon-s-mind-14925",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/85442146.jpg",
-    "points": 7
-  },
-  {
-    "id": 13035077,
-    "name": "Dragonic Diagram",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/dragonic-diagram-8341",
-    "archetype": "True Draco",
-    "image": "https://images.ygoprodeck.com/images/cards_small/13035077.jpg",
-    "points": 5
-  },
-  {
-    "id": 24799107,
-    "name": "Dragonmaid Sheou",
-    "type": "fusion",
-    "url": "https://ygoprodeck.com/card/dragonmaid-sheou-10796",
-    "archetype": "Dragonmaid",
-    "image": "https://images.ygoprodeck.com/images/cards_small/24799107.jpg",
-    "points": 10
-  },
-  {
-    "id": 57416183,
-    "name": "Dragonmaid Tidying",
-    "type": "trap",
-    "url": "https://ygoprodeck.com/card/dragonmaid-tidying-10976",
-    "archetype": "Dragonmaid",
-    "image": "https://images.ygoprodeck.com/images/cards_small/57416183.jpg",
-    "points": 1
+    "points": 11
   },
   {
     "id": 94145021,
@@ -1752,7 +2076,16 @@
     "url": "https://ygoprodeck.com/card/drytron-alpha-thuban-11332",
     "archetype": "Drytron",
     "image": "https://images.ygoprodeck.com/images/cards_small/97148796.jpg",
-    "points": 33
+    "points": 7
+  },
+  {
+    "id": 56863746,
+    "name": "Drytron Meteonis DA Draconids",
+    "type": "ritual",
+    "url": "https://ygoprodeck.com/card/drytron-meteonis-da-draconids-14419",
+    "archetype": "Drytron",
+    "image": "https://images.ygoprodeck.com/images/cards_small/56863746.jpg",
+    "points": 40
   },
   {
     "id": 1174075,
@@ -1761,16 +2094,7 @@
     "url": "https://ygoprodeck.com/card/drytron-mu-beta-fafnir-11917",
     "archetype": "Drytron",
     "image": "https://images.ygoprodeck.com/images/cards_small/1174075.jpg",
-    "points": 33
-  },
-  {
-    "id": 39973386,
-    "name": "Duality",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/duality-13609",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/39973386.jpg",
-    "points": 1
+    "points": 18
   },
   {
     "id": 10875327,
@@ -1806,7 +2130,7 @@
     "url": "https://ygoprodeck.com/card/eclipse-wyvern-4415",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/51858306.jpg",
-    "points": 33
+    "points": 11
   },
   {
     "id": 97268402,
@@ -1815,7 +2139,7 @@
     "url": "https://ygoprodeck.com/card/effect-veiler-8093",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/97268402.jpg",
-    "points": 8
+    "points": 6
   },
   {
     "id": 31596518,
@@ -1854,15 +2178,6 @@
     "points": 7
   },
   {
-    "id": 17412721,
-    "name": "Elder Entity Norden",
-    "type": "fusion",
-    "url": "https://ygoprodeck.com/card/elder-entity-norden-1508",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/17412721.jpg",
-    "points": 91
-  },
-  {
     "id": 90050480,
     "name": "Elemental HERO Cosmo Neos",
     "type": "fusion",
@@ -1872,13 +2187,31 @@
     "points": 21
   },
   {
+    "id": 50208444,
+    "name": "Elemental Saga Doriado",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/elemental-saga-doriado-15839",
+    "archetype": "Doriado",
+    "image": "https://images.ygoprodeck.com/images/cards_small/50208444.jpg",
+    "points": 15
+  },
+  {
+    "id": 5559570,
+    "name": "Elfnote June Pride",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/elfnote-june-pride-15674",
+    "archetype": "Elfnote",
+    "image": "https://images.ygoprodeck.com/images/cards_small/5559570.jpg",
+    "points": 25
+  },
+  {
     "id": 13597785,
     "name": "Elfnote Lucina",
     "type": "effect",
     "url": "https://ygoprodeck.com/card/elfnote-lucina-15345",
     "archetype": "Elfnote",
     "image": "https://images.ygoprodeck.com/images/cards_small/13597785.jpg",
-    "points": 1
+    "points": 8
   },
   {
     "id": 12375297,
@@ -1887,7 +2220,7 @@
     "url": "https://ygoprodeck.com/card/elfnote-power-patron-15342",
     "archetype": "Elfnote",
     "image": "https://images.ygoprodeck.com/images/cards_small/12375297.jpg",
-    "points": 15
+    "points": 22
   },
   {
     "id": 56651978,
@@ -1905,7 +2238,7 @@
     "url": "https://ygoprodeck.com/card/elfnote-tinia-15347",
     "archetype": "Elfnote",
     "image": "https://images.ygoprodeck.com/images/cards_small/59581480.jpg",
-    "points": 3
+    "points": 11
   },
   {
     "id": 38648860,
@@ -1932,7 +2265,7 @@
     "url": "https://ygoprodeck.com/card/emergency-13884",
     "archetype": "Rescue-ACE",
     "image": "https://images.ygoprodeck.com/images/cards_small/61292243.jpg",
-    "points": 33
+    "points": 3
   },
   {
     "id": 87462901,
@@ -1942,6 +2275,15 @@
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/87462901.jpg",
     "points": 0
+  },
+  {
+    "id": 34041788,
+    "name": "Empire of Endymion",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/empire-of-endymion-15416",
+    "archetype": "Endymion",
+    "image": "https://images.ygoprodeck.com/images/cards_small/34041788.jpg",
+    "points": 5
   },
   {
     "id": 98045062,
@@ -1968,7 +2310,7 @@
     "url": "https://ygoprodeck.com/card/eva-8826",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/40177746.jpg",
-    "points": 1
+    "points": 5
   },
   {
     "id": 15693423,
@@ -1977,7 +2319,7 @@
     "url": "https://ygoprodeck.com/card/evenly-matched-8591",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/15693423.jpg",
-    "points": 7
+    "points": 5
   },
   {
     "id": 45222299,
@@ -2040,7 +2382,7 @@
     "url": "https://ygoprodeck.com/card/exosister-betrayal-15368",
     "archetype": "Exosister",
     "image": "https://images.ygoprodeck.com/images/cards_small/52335937.jpg",
-    "points": 7
+    "points": 15
   },
   {
     "id": 42741437,
@@ -2067,7 +2409,16 @@
     "url": "https://ygoprodeck.com/card/expurrely-noir-13450",
     "archetype": "Purrely",
     "image": "https://images.ygoprodeck.com/images/cards_small/83827392.jpg",
-    "points": 33
+    "points": 51
+  },
+  {
+    "id": 6195332,
+    "name": "Exstellarknight Constellar Ptolemy Ω7",
+    "type": "xyz",
+    "url": "https://ygoprodeck.com/card/exstellarknight-constellar-ptolemy-ω7-15402",
+    "archetype": "Constellar",
+    "image": "https://images.ygoprodeck.com/images/cards_small/6195332.jpg",
+    "points": 5
   },
   {
     "id": 34022970,
@@ -2085,7 +2436,7 @@
     "url": "https://ygoprodeck.com/card/f-a-dawn-dragster-9428",
     "archetype": "F.A.",
     "image": "https://images.ygoprodeck.com/images/cards_small/33158448.jpg",
-    "points": 20
+    "points": 22
   },
   {
     "id": 21281085,
@@ -2094,7 +2445,16 @@
     "url": "https://ygoprodeck.com/card/fabled-levilazebul-14813",
     "archetype": "Fabled",
     "image": "https://images.ygoprodeck.com/images/cards_small/21281085.jpg",
-    "points": 0
+    "points": 5
+  },
+  {
+    "id": 86937530,
+    "name": "Fairy Tail - Luna",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/fairy-tail-luna-8866",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/86937530.jpg",
+    "points": 5
   },
   {
     "id": 19144622,
@@ -2112,7 +2472,7 @@
     "url": "https://ygoprodeck.com/card/fairy-tail-snow-4737",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/55623480.jpg",
-    "points": 10
+    "points": 15
   },
   {
     "id": 27632520,
@@ -2121,7 +2481,7 @@
     "url": "https://ygoprodeck.com/card/fairy-tail-wiccat-15502",
     "archetype": "Fairy Tail",
     "image": "https://images.ygoprodeck.com/images/cards_small/27632520.jpg",
-    "points": 10
+    "points": 15
   },
   {
     "id": 56725612,
@@ -2130,7 +2490,7 @@
     "url": "https://ygoprodeck.com/card/fairy-tail-ball-15503",
     "archetype": "Fairy Tail",
     "image": "https://images.ygoprodeck.com/images/cards_small/56725612.jpg",
-    "points": 10
+    "points": 15
   },
   {
     "id": 73819701,
@@ -2140,24 +2500,6 @@
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/73819701.jpg",
     "points": 30
-  },
-  {
-    "id": 78706415,
-    "name": "Fiber Jar",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/fiber-jar-6613",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/78706415.jpg",
-    "points": 30
-  },
-  {
-    "id": 70538272,
-    "name": "Filia Regis",
-    "type": "fusion",
-    "url": "https://ygoprodeck.com/card/filia-regis-14942",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/70538272.jpg",
-    "points": 7
   },
   {
     "id": 54261514,
@@ -2193,7 +2535,7 @@
     "url": "https://ygoprodeck.com/card/fire-king-courtier-ulcanix-14350",
     "archetype": "Fire King",
     "image": "https://images.ygoprodeck.com/images/cards_small/44455560.jpg",
-    "points": 15
+    "points": 5
   },
   {
     "id": 2526224,
@@ -2202,7 +2544,7 @@
     "url": "https://ygoprodeck.com/card/fire-king-high-avatar-kirin-14051",
     "archetype": "Fire King",
     "image": "https://images.ygoprodeck.com/images/cards_small/2526224.jpg",
-    "points": 5
+    "points": 2
   },
   {
     "id": 93369354,
@@ -2214,13 +2556,22 @@
     "points": 33
   },
   {
+    "id": 80611581,
+    "name": "Floowandereeze & Empen",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/floowandereeze-empen-12336",
+    "archetype": "Floowandereeze",
+    "image": "https://images.ygoprodeck.com/images/cards_small/80611581.jpg",
+    "points": 13
+  },
+  {
     "id": 18940725,
     "name": "Floowandereeze & Robina",
     "type": "effect",
     "url": "https://ygoprodeck.com/card/floowandereeze-robina-12337",
     "archetype": "Floowandereeze",
     "image": "https://images.ygoprodeck.com/images/cards_small/18940725.jpg",
-    "points": 33
+    "points": 7
   },
   {
     "id": 69087397,
@@ -2229,7 +2580,7 @@
     "url": "https://ygoprodeck.com/card/floowandereeze-and-the-advent-of-adventure-12782",
     "archetype": "Floowandereeze",
     "image": "https://images.ygoprodeck.com/images/cards_small/69087397.jpg",
-    "points": 33
+    "points": 11
   },
   {
     "id": 28126717,
@@ -2238,7 +2589,7 @@
     "url": "https://ygoprodeck.com/card/floowandereeze-and-the-magnificent-map-12332",
     "archetype": "Floowandereeze",
     "image": "https://images.ygoprodeck.com/images/cards_small/28126717.jpg",
-    "points": 33
+    "points": 20
   },
   {
     "id": 80978111,
@@ -2256,7 +2607,7 @@
     "url": "https://ygoprodeck.com/card/foolish-burial-6837",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/81439173.jpg",
-    "points": 25
+    "points": 15
   },
   {
     "id": 35726888,
@@ -2265,7 +2616,7 @@
     "url": "https://ygoprodeck.com/card/foolish-burial-goods-3025",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/35726888.jpg",
-    "points": 7
+    "points": 11
   },
   {
     "id": 25789292,
@@ -2283,7 +2634,7 @@
     "url": "https://ygoprodeck.com/card/forbidden-crown-15322",
     "archetype": "Forbidden",
     "image": "https://images.ygoprodeck.com/images/cards_small/98829635.jpg",
-    "points": 10
+    "points": 8
   },
   {
     "id": 24299458,
@@ -2292,7 +2643,7 @@
     "url": "https://ygoprodeck.com/card/forbidden-droplet-11026",
     "archetype": "Forbidden",
     "image": "https://images.ygoprodeck.com/images/cards_small/24299458.jpg",
-    "points": 10
+    "points": 7
   },
   {
     "id": 27243130,
@@ -2346,7 +2697,7 @@
     "url": "https://ygoprodeck.com/card/frightfur-patchwork-2954",
     "archetype": "Edge Imp",
     "image": "https://images.ygoprodeck.com/images/cards_small/34773082.jpg",
-    "points": 33
+    "points": 15
   },
   {
     "id": 4931121,
@@ -2358,13 +2709,22 @@
     "points": 0
   },
   {
+    "id": 45536531,
+    "name": "Funny Dark Rabbit",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/funny-dark-rabbit-15657",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/45536531.jpg",
+    "points": 11
+  },
+  {
     "id": 52947044,
     "name": "Fusion Destiny",
     "type": "spell",
     "url": "https://ygoprodeck.com/card/fusion-destiny-9980",
     "archetype": "Destiny HERO",
     "image": "https://images.ygoprodeck.com/images/cards_small/52947044.jpg",
-    "points": 33
+    "points": 3
   },
   {
     "id": 70088809,
@@ -2385,6 +2745,15 @@
     "points": 0
   },
   {
+    "id": 12908094,
+    "name": "Gagaga Magician - Gagaga Magic",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/gagaga-magician-gagaga-magic-15579",
+    "archetype": "Gagaga",
+    "image": "https://images.ygoprodeck.com/images/cards_small/12908094.jpg",
+    "points": 4
+  },
+  {
     "id": 88917691,
     "name": "Gagagaga Girl",
     "type": "xyz",
@@ -2403,6 +2772,15 @@
     "points": 0
   },
   {
+    "id": 91714772,
+    "name": "Galaxy Defense Robot Orbital 7",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/galaxy-defense-robot-orbital-7-15633",
+    "archetype": "Galaxy",
+    "image": "https://images.ygoprodeck.com/images/cards_small/91714772.jpg",
+    "points": 20
+  },
+  {
     "id": 85747929,
     "name": "Galaxy Photon Dragon",
     "type": "xyz",
@@ -2418,7 +2796,7 @@
     "url": "https://ygoprodeck.com/card/galaxy-eyes-tachyon-primal-14496",
     "archetype": "Galaxy",
     "image": "https://images.ygoprodeck.com/images/cards_small/45710945.jpg",
-    "points": 5
+    "points": 33
   },
   {
     "id": 32530043,
@@ -2427,7 +2805,7 @@
     "url": "https://ygoprodeck.com/card/gallant-granite-10382",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/32530043.jpg",
-    "points": 33
+    "points": 25
   },
   {
     "id": 55063751,
@@ -2466,6 +2844,15 @@
     "points": 100
   },
   {
+    "id": 88931417,
+    "name": "Gatling Ogre",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/gatling-ogre-15641",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/88931417.jpg",
+    "points": 51
+  },
+  {
     "id": 47611119,
     "name": "Gem-Knight Lady Lapis Lazuli",
     "type": "fusion",
@@ -2484,13 +2871,31 @@
     "points": 66
   },
   {
+    "id": 25342956,
+    "name": "Gem-Knight Master Diamond Dispersion",
+    "type": "fusion",
+    "url": "https://ygoprodeck.com/card/gem-knight-master-diamond-dispersion-14816",
+    "archetype": "Gem-",
+    "image": "https://images.ygoprodeck.com/images/cards_small/25342956.jpg",
+    "points": 80
+  },
+  {
+    "id": 7656689,
+    "name": "Genni, the Maid of Endymion",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/genni-the-maid-of-endymion-15415",
+    "archetype": "Endymion",
+    "image": "https://images.ygoprodeck.com/images/cards_small/7656689.jpg",
+    "points": 3
+  },
+  {
     "id": 73642296,
     "name": "Ghost Belle & Haunted Mansion",
     "type": "effect",
     "url": "https://ygoprodeck.com/card/ghost-belle-haunted-mansion-9263",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/73642296.jpg",
-    "points": 6
+    "points": 4
   },
   {
     "id": 62219643,
@@ -2517,7 +2922,7 @@
     "url": "https://ygoprodeck.com/card/ghost-ogre-snow-rabbit-5052",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/59438930.jpg",
-    "points": 4
+    "points": 5
   },
   {
     "id": 62015409,
@@ -2538,13 +2943,22 @@
     "points": 3
   },
   {
+    "id": 53334641,
+    "name": "Ghostrick Angel of Mischief",
+    "type": "xyz",
+    "url": "https://ygoprodeck.com/card/ghostrick-angel-of-mischief-4545",
+    "archetype": "Ghostrick",
+    "image": "https://images.ygoprodeck.com/images/cards_small/53334641.jpg",
+    "points": 100
+  },
+  {
     "id": 42703248,
     "name": "Giant Trunade",
     "type": "spell",
     "url": "https://ygoprodeck.com/card/giant-trunade-3644",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/42703248.jpg",
-    "points": 40
+    "points": 10
   },
   {
     "id": 54498517,
@@ -2553,7 +2967,7 @@
     "url": "https://ygoprodeck.com/card/gigantic-spright-13165",
     "archetype": "Spright",
     "image": "https://images.ygoprodeck.com/images/cards_small/54498517.jpg",
-    "points": 7
+    "points": 15
   },
   {
     "id": 55204071,
@@ -2619,12 +3033,12 @@
     "points": 80
   },
   {
-    "id": 67441435,
-    "name": "Glow-Up Bulb",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/glow-up-bulb-5666",
+    "id": 32044675,
+    "name": "Glitch Clutch Nullgainer",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/glitch-clutch-nullgainer-15659",
     "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/67441435.jpg",
+    "image": "https://images.ygoprodeck.com/images/cards_small/32044675.jpg",
     "points": 15
   },
   {
@@ -2652,7 +3066,7 @@
     "url": "https://ygoprodeck.com/card/goblin-biker-grand-breakout-14582",
     "archetype": "Goblin",
     "image": "https://images.ygoprodeck.com/images/cards_small/29111045.jpg",
-    "points": 7
+    "points": 3
   },
   {
     "id": 90711610,
@@ -2661,7 +3075,7 @@
     "url": "https://ygoprodeck.com/card/goblin-biker-grand-entrance-14179",
     "archetype": "Goblin",
     "image": "https://images.ygoprodeck.com/images/cards_small/90711610.jpg",
-    "points": 15
+    "points": 10
   },
   {
     "id": 75500286,
@@ -2691,6 +3105,15 @@
     "points": 0
   },
   {
+    "id": 76548531,
+    "name": "Gorgonic Umbral Horror",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/gorgonic-umbral-horror-15850",
+    "archetype": "Gorgonic",
+    "image": "https://images.ygoprodeck.com/images/cards_small/76548531.jpg",
+    "points": 5
+  },
+  {
     "id": 53334471,
     "name": "Gozen Match",
     "type": "trap",
@@ -2706,16 +3129,7 @@
     "url": "https://ygoprodeck.com/card/graceful-charity-6673",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/79571449.jpg",
-    "points": 40
-  },
-  {
-    "id": 34230233,
-    "name": "Grapha, Dragon Lord of Dark World",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/grapha-dragon-lord-of-dark-world-2907",
-    "archetype": "Dark World",
-    "image": "https://images.ygoprodeck.com/images/cards_small/34230233.jpg",
-    "points": 5
+    "points": 25
   },
   {
     "id": 39552584,
@@ -2724,7 +3138,7 @@
     "url": "https://ygoprodeck.com/card/grapha-dragon-overlord-of-dark-world-13438",
     "archetype": "Dark World",
     "image": "https://images.ygoprodeck.com/images/cards_small/39552584.jpg",
-    "points": 5
+    "points": 33
   },
   {
     "id": 83266092,
@@ -2743,6 +3157,15 @@
     "archetype": "Gravekeeper's",
     "image": "https://images.ygoprodeck.com/images/cards_small/59494222.jpg",
     "points": 0
+  },
+  {
+    "id": 97462632,
+    "name": "Griffoh",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/griffoh-15555",
+    "archetype": "Light and Darkness Ritual",
+    "image": "https://images.ygoprodeck.com/images/cards_small/97462632.jpg",
+    "points": 11
   },
   {
     "id": 22888900,
@@ -2787,7 +3210,7 @@
     "url": "https://ygoprodeck.com/card/harpie-s-feather-duster-1573",
     "archetype": "Harpie",
     "image": "https://images.ygoprodeck.com/images/cards_small/18144507.jpg",
-    "points": 9
+    "points": 7
   },
   {
     "id": 87639778,
@@ -2841,7 +3264,7 @@
     "url": "https://ygoprodeck.com/card/heavy-storm-1690",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/19613556.jpg",
-    "points": 6
+    "points": 4
   },
   {
     "id": 21074344,
@@ -2860,6 +3283,15 @@
     "archetype": "Herald",
     "image": "https://images.ygoprodeck.com/images/cards_small/17266660.jpg",
     "points": 3
+  },
+  {
+    "id": 44665365,
+    "name": "Herald of Perfection",
+    "type": "ritual",
+    "url": "https://ygoprodeck.com/card/herald-of-perfection-3802",
+    "archetype": "Herald",
+    "image": "https://images.ygoprodeck.com/images/cards_small/44665365.jpg",
+    "points": 51
   },
   {
     "id": 94689635,
@@ -2889,6 +3321,24 @@
     "points": 50
   },
   {
+    "id": 48546368,
+    "name": "Herald of Ultimateness",
+    "type": "ritual",
+    "url": "https://ygoprodeck.com/card/herald-of-ultimateness-4145",
+    "archetype": "Herald",
+    "image": "https://images.ygoprodeck.com/images/cards_small/48546368.jpg",
+    "points": 51
+  },
+  {
+    "id": 2729965,
+    "name": "Hey, Space Trunade!",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/hey-space-trunade-15782",
+    "archetype": "Cyclone",
+    "image": "https://images.ygoprodeck.com/images/cards_small/2729965.jpg",
+    "points": 11
+  },
+  {
     "id": 64697431,
     "name": "Hey, Trunade!",
     "type": "spell",
@@ -2898,13 +3348,22 @@
     "points": 0
   },
   {
+    "id": 37654623,
+    "name": "Hideout in the Sky, Coulomb",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/hideout-in-the-sky-coulomb-15607",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/37654623.jpg",
+    "points": 8
+  },
+  {
     "id": 9753964,
     "name": "Hot Red Dragon Archfiend Abyss",
     "type": "synchro",
     "url": "https://ygoprodeck.com/card/hot-red-dragon-archfiend-abyss-824",
     "archetype": "Archfiend",
     "image": "https://images.ygoprodeck.com/images/cards_small/9753964.jpg",
-    "points": 20
+    "points": 33
   },
   {
     "id": 62242678,
@@ -2916,6 +3375,15 @@
     "points": 21
   },
   {
+    "id": 87818869,
+    "name": "Hyper Rank-Up-Magic Ultimate Force",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/hyper-rank-up-magic-ultimate-force-15622",
+    "archetype": "Rank-Up-Magic",
+    "image": "https://images.ygoprodeck.com/images/cards_small/87818869.jpg",
+    "points": 1
+  },
+  {
     "id": 67517351,
     "name": "Hyper Rank-Up-Magic Utopiforce",
     "type": "spell",
@@ -2923,6 +3391,15 @@
     "archetype": "Rank-Up-Magic",
     "image": "https://images.ygoprodeck.com/images/cards_small/67517351.jpg",
     "points": 1
+  },
+  {
+    "id": 33166263,
+    "name": "Hyperinvoked Aeon",
+    "type": "fusion",
+    "url": "https://ygoprodeck.com/card/hyperinvoked-aeon-15681",
+    "archetype": "Invoked",
+    "image": "https://images.ygoprodeck.com/images/cards_small/33166263.jpg",
+    "points": 20
   },
   {
     "id": 20899496,
@@ -2967,7 +3444,7 @@
     "url": "https://ygoprodeck.com/card/illusion-gate-15284",
     "archetype": "Phantasm",
     "image": "https://images.ygoprodeck.com/images/cards_small/33017964.jpg",
-    "points": 10
+    "points": 4
   },
   {
     "id": 12266229,
@@ -2988,22 +3465,13 @@
     "points": 100
   },
   {
-    "id": 84941194,
-    "name": "Imsety, Glory of Horus",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/imsety-glory-of-horus-14002",
-    "archetype": "Horus",
-    "image": "https://images.ygoprodeck.com/images/cards_small/84941194.jpg",
-    "points": 33
-  },
-  {
     "id": 55273560,
     "name": "Incredible Ecclesia, the Virtuous",
     "type": "effect",
     "url": "https://ygoprodeck.com/card/incredible-ecclesia-the-virtuous-12494",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/55273560.jpg",
-    "points": 3
+    "points": 5
   },
   {
     "id": 29423048,
@@ -3012,7 +3480,7 @@
     "url": "https://ygoprodeck.com/card/infernal-flame-banshee-14054",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/29423048.jpg",
-    "points": 33
+    "points": 25
   },
   {
     "id": 66957584,
@@ -3021,7 +3489,7 @@
     "url": "https://ygoprodeck.com/card/infernity-launcher-5623",
     "archetype": "Infernity",
     "image": "https://images.ygoprodeck.com/images/cards_small/66957584.jpg",
-    "points": 88
+    "points": 40
   },
   {
     "id": 97051536,
@@ -3030,7 +3498,7 @@
     "url": "https://ygoprodeck.com/card/infernoid-evil-14243",
     "archetype": "Infernoid",
     "image": "https://images.ygoprodeck.com/images/cards_small/97051536.jpg",
-    "points": 7
+    "points": 10
   },
   {
     "id": 10045474,
@@ -3039,6 +3507,15 @@
     "url": "https://ygoprodeck.com/card/infinite-impermanence-9220",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/10045474.jpg",
+    "points": 7
+  },
+  {
+    "id": 96345184,
+    "name": "Infinity of the Sacred Beasts - Raviel, Lord of Phantasms",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/infinity-of-the-sacred-beasts-raviel-lord-of-phantasms-15596",
+    "archetype": "Phantasm",
+    "image": "https://images.ygoprodeck.com/images/cards_small/96345184.jpg",
     "points": 11
   },
   {
@@ -3084,7 +3561,7 @@
     "url": "https://ygoprodeck.com/card/iron-thunder-14198",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/12682213.jpg",
-    "points": 3
+    "points": 8
   },
   {
     "id": 9742784,
@@ -3114,6 +3591,15 @@
     "points": 100
   },
   {
+    "id": 73218792,
+    "name": "Junk Meister",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/junk-meister-15418",
+    "archetype": "Junk",
+    "image": "https://images.ygoprodeck.com/images/cards_small/73218792.jpg",
+    "points": 4
+  },
+  {
     "id": 77075360,
     "name": "Junk Speeder",
     "type": "synchro",
@@ -3123,13 +3609,22 @@
     "points": 100
   },
   {
+    "id": 52553102,
+    "name": "Jurrac Astero",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/jurrac-astero-14818",
+    "archetype": "Jurrac",
+    "image": "https://images.ygoprodeck.com/images/cards_small/52553102.jpg",
+    "points": 5
+  },
+  {
     "id": 47960073,
     "name": "K9-04 Noroi",
     "type": "effect",
     "url": "https://ygoprodeck.com/card/k9-04-noroi-15206",
     "archetype": "K9",
     "image": "https://images.ygoprodeck.com/images/cards_small/47960073.jpg",
-    "points": 15
+    "points": 20
   },
   {
     "id": 27420823,
@@ -3138,7 +3633,7 @@
     "url": "https://ygoprodeck.com/card/k9-17-ripper-14976",
     "archetype": "K9",
     "image": "https://images.ygoprodeck.com/images/cards_small/27420823.jpg",
-    "points": 30
+    "points": 33
   },
   {
     "id": 92248362,
@@ -3147,7 +3642,7 @@
     "url": "https://ygoprodeck.com/card/k9-17-izuna-14971",
     "archetype": "K9",
     "image": "https://images.ygoprodeck.com/images/cards_small/92248362.jpg",
-    "points": 20
+    "points": 15
   },
   {
     "id": 28642461,
@@ -3159,22 +3654,13 @@
     "points": 33
   },
   {
-    "id": 91025875,
-    "name": "K9-ØØ Lupis",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/k9-øø-lupis-14980",
-    "archetype": "K9",
-    "image": "https://images.ygoprodeck.com/images/cards_small/91025875.jpg",
-    "points": 5
-  },
-  {
     "id": 31286915,
     "name": "K9-X \"Ripper/M\"",
     "type": "xyz",
     "url": "https://ygoprodeck.com/card/k9-x-ripper-m-15328",
     "archetype": "K9",
     "image": "https://images.ygoprodeck.com/images/cards_small/31286915.jpg",
-    "points": 10
+    "points": 11
   },
   {
     "id": 90303227,
@@ -3183,7 +3669,7 @@
     "url": "https://ygoprodeck.com/card/k9-x-werewolf-14977",
     "archetype": "K9",
     "image": "https://images.ygoprodeck.com/images/cards_small/90303227.jpg",
-    "points": 10
+    "points": 100
   },
   {
     "id": 35059553,
@@ -3201,7 +3687,7 @@
     "url": "https://ygoprodeck.com/card/kashtira-arise-heart-13486",
     "archetype": "Heart",
     "image": "https://images.ygoprodeck.com/images/cards_small/48626373.jpg",
-    "points": 97
+    "points": 100
   },
   {
     "id": 32909498,
@@ -3210,7 +3696,7 @@
     "url": "https://ygoprodeck.com/card/kashtira-fenrir-13288",
     "archetype": "Kashtira",
     "image": "https://images.ygoprodeck.com/images/cards_small/32909498.jpg",
-    "points": 30
+    "points": 11
   },
   {
     "id": 68304193,
@@ -3228,7 +3714,7 @@
     "url": "https://ygoprodeck.com/card/kelbek-the-ancient-vanguard-13255",
     "archetype": "Exchange of the Spirit",
     "image": "https://images.ygoprodeck.com/images/cards_small/25926710.jpg",
-    "points": 50
+    "points": 33
   },
   {
     "id": 63542003,
@@ -3237,7 +3723,7 @@
     "url": "https://ygoprodeck.com/card/keldo-the-sacred-protector-13189",
     "archetype": "Exchange of the Spirit",
     "image": "https://images.ygoprodeck.com/images/cards_small/63542003.jpg",
-    "points": 2
+    "points": 3
   },
   {
     "id": 6153210,
@@ -3327,7 +3813,7 @@
     "url": "https://ygoprodeck.com/card/king-of-the-feral-imps-984",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/11398059.jpg",
-    "points": 33
+    "points": 25
   },
   {
     "id": 16528181,
@@ -3336,16 +3822,7 @@
     "url": "https://ygoprodeck.com/card/king-s-sarcophagus-14003",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/16528181.jpg",
-    "points": 33
-  },
-  {
-    "id": 98007437,
-    "name": "Knight Armed Dragon, the Armored Knight Dragon",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/knight-armed-dragon-the-armored-knight-dragon-14456",
-    "archetype": "Light and Darkness Dragon",
-    "image": "https://images.ygoprodeck.com/images/cards_small/98007437.jpg",
-    "points": 3
+    "points": 40
   },
   {
     "id": 10158145,
@@ -3372,7 +3849,7 @@
     "url": "https://ygoprodeck.com/card/koa-ki-meiru-guardian-3840",
     "archetype": "Koa'ki Meiru",
     "image": "https://images.ygoprodeck.com/images/cards_small/45041488.jpg",
-    "points": 3
+    "points": 4
   },
   {
     "id": 14309486,
@@ -3381,7 +3858,7 @@
     "url": "https://ygoprodeck.com/card/koa-ki-meiru-overload-1226",
     "archetype": "Koa'ki Meiru",
     "image": "https://images.ygoprodeck.com/images/cards_small/14309486.jpg",
-    "points": 3
+    "points": 4
   },
   {
     "id": 49680980,
@@ -3390,7 +3867,7 @@
     "url": "https://ygoprodeck.com/card/koa-ki-meiru-sandman-4233",
     "archetype": "Koa'ki Meiru",
     "image": "https://images.ygoprodeck.com/images/cards_small/49680980.jpg",
-    "points": 3
+    "points": 4
   },
   {
     "id": 66816282,
@@ -3399,7 +3876,16 @@
     "url": "https://ygoprodeck.com/card/koa-ki-meiru-wall-5612",
     "archetype": "Koa'ki Meiru",
     "image": "https://images.ygoprodeck.com/images/cards_small/66816282.jpg",
-    "points": 3
+    "points": 4
+  },
+  {
+    "id": 10611873,
+    "name": "Kulshe, the Beacon of Raise Moon",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/kulshe-the-beacon-of-raise-moon-15889",
+    "archetype": "Raise Moon",
+    "image": "https://images.ygoprodeck.com/images/cards_small/10611873.jpg",
+    "points": 4
   },
   {
     "id": 29726552,
@@ -3409,6 +3895,15 @@
     "archetype": "Kaiju",
     "image": "https://images.ygoprodeck.com/images/cards_small/29726552.jpg",
     "points": 0
+  },
+  {
+    "id": 14965712,
+    "name": "Kuriboh - Multiply!",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/kuriboh-multiply-15580",
+    "archetype": "Kuriboh",
+    "image": "https://images.ygoprodeck.com/images/cards_small/14965712.jpg",
+    "points": 10
   },
   {
     "id": 35405755,
@@ -3426,16 +3921,7 @@
     "url": "https://ygoprodeck.com/card/lady-labrynth-of-the-silver-castle-13386",
     "archetype": "Labrynth",
     "image": "https://images.ygoprodeck.com/images/cards_small/81497285.jpg",
-    "points": 40
-  },
-  {
-    "id": 48658295,
-    "name": "Lady's Dragonmaid",
-    "type": "fusion",
-    "url": "https://ygoprodeck.com/card/lady-s-dragonmaid-14837",
-    "archetype": "Dragonmaid",
-    "image": "https://images.ygoprodeck.com/images/cards_small/48658295.jpg",
-    "points": 10
+    "points": 27
   },
   {
     "id": 74615388,
@@ -3483,22 +3969,13 @@
     "points": 80
   },
   {
-    "id": 86541496,
-    "name": "Left Arm Offering",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/left-arm-offering-7249",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/86541496.jpg",
-    "points": 7
-  },
-  {
     "id": 90681088,
     "name": "Legendary Fire King Ponix",
     "type": "effect",
     "url": "https://ygoprodeck.com/card/legendary-fire-king-ponix-14136",
     "archetype": "Fire King",
     "image": "https://images.ygoprodeck.com/images/cards_small/90681088.jpg",
-    "points": 7
+    "points": 2
   },
   {
     "id": 34235530,
@@ -3517,6 +3994,15 @@
     "archetype": "Six Samurai",
     "image": "https://images.ygoprodeck.com/images/cards_small/29981921.jpg",
     "points": 10
+  },
+  {
+    "id": 34950192,
+    "name": "Lev Shaddoll Fusion",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/lev-shaddoll-fusion-15395",
+    "archetype": "Fusion",
+    "image": "https://images.ygoprodeck.com/images/cards_small/34950192.jpg",
+    "points": 3
   },
   {
     "id": 57421866,
@@ -3546,6 +4032,15 @@
     "points": 20
   },
   {
+    "id": 33599853,
+    "name": "Light and Darkness Ritual",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/light-and-darkness-ritual-15556",
+    "archetype": "Light and Darkness Ritual",
+    "image": "https://images.ygoprodeck.com/images/cards_small/33599853.jpg",
+    "points": 8
+  },
+  {
     "id": 73206827,
     "name": "Light Barrier",
     "type": "spell",
@@ -3555,13 +4050,13 @@
     "points": 1
   },
   {
-    "id": 35614780,
-    "name": "Light End Sublimation Dragon",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/light-end-sublimation-dragon-14458",
-    "archetype": "Light and Darkness Dragon",
-    "image": "https://images.ygoprodeck.com/images/cards_small/35614780.jpg",
-    "points": 1
+    "id": 89753095,
+    "name": "Lightning Crash",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/lightning-crash-15621",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/89753095.jpg",
+    "points": 20
   },
   {
     "id": 40672993,
@@ -3579,7 +4074,7 @@
     "url": "https://ygoprodeck.com/card/lightning-storm-10639",
     "archetype": "Cyclone",
     "image": "https://images.ygoprodeck.com/images/cards_small/14532163.jpg",
-    "points": 12
+    "points": 8
   },
   {
     "id": 69162969,
@@ -3597,16 +4092,16 @@
     "url": "https://ygoprodeck.com/card/lightsworn-dragonling-14299",
     "archetype": "Lightsworn",
     "image": "https://images.ygoprodeck.com/images/cards_small/59481082.jpg",
-    "points": 10
+    "points": 5
   },
   {
-    "id": 48686504,
-    "name": "Lonefire Blossom",
+    "id": 7925734,
+    "name": "Link Apple",
     "type": "effect",
-    "url": "https://ygoprodeck.com/card/lonefire-blossom-4158",
+    "url": "https://ygoprodeck.com/card/link-apple-10324",
     "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/48686504.jpg",
-    "points": 10
+    "image": "https://images.ygoprodeck.com/images/cards_small/7925734.jpg",
+    "points": 11
   },
   {
     "id": 24348804,
@@ -3645,24 +4140,6 @@
     "points": 51
   },
   {
-    "id": 10182251,
-    "name": "Lyrilusc - Beryl Canary",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/lyrilusc-beryl-canary-12213",
-    "archetype": "Lyrilusc",
-    "image": "https://images.ygoprodeck.com/images/cards_small/10182251.jpg",
-    "points": 5
-  },
-  {
-    "id": 45354718,
-    "name": "Lyrilusc - Bird Call",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/lyrilusc-bird-call-12288",
-    "archetype": "Lyrilusc",
-    "image": "https://images.ygoprodeck.com/images/cards_small/45354718.jpg",
-    "points": 5
-  },
-  {
     "id": 76815942,
     "name": "Lyrilusc - Independent Nightingale",
     "type": "fusion",
@@ -3670,24 +4147,6 @@
     "archetype": "Lyrilusc",
     "image": "https://images.ygoprodeck.com/images/cards_small/76815942.jpg",
     "points": 1
-  },
-  {
-    "id": 60954556,
-    "name": "Lyrilusc - Sapphire Swallow",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/lyrilusc-sapphire-swallow-8329",
-    "archetype": "Lyrilusc",
-    "image": "https://images.ygoprodeck.com/images/cards_small/60954556.jpg",
-    "points": 3
-  },
-  {
-    "id": 97949165,
-    "name": "Lyrilusc - Turquoise Warbler",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/lyrilusc-turquoise-warbler-8330",
-    "archetype": "Lyrilusc",
-    "image": "https://images.ygoprodeck.com/images/cards_small/97949165.jpg",
-    "points": 3
   },
   {
     "id": 4423206,
@@ -3714,7 +4173,7 @@
     "url": "https://ygoprodeck.com/card/magical-explosion-2785",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/32723153.jpg",
-    "points": 75
+    "points": 100
   },
   {
     "id": 85852291,
@@ -3732,7 +4191,7 @@
     "url": "https://ygoprodeck.com/card/magical-mid-breaker-field-6021",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/71650854.jpg",
-    "points": 60
+    "points": 20
   },
   {
     "id": 34206604,
@@ -3741,7 +4200,7 @@
     "url": "https://ygoprodeck.com/card/magical-scientist-2906",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/34206604.jpg",
-    "points": 95
+    "points": 50
   },
   {
     "id": 79613121,
@@ -3759,7 +4218,16 @@
     "url": "https://ygoprodeck.com/card/magicians-souls-10601",
     "archetype": "Dark Magician",
     "image": "https://images.ygoprodeck.com/images/cards_small/97631303.jpg",
-    "points": 10
+    "points": 15
+  },
+  {
+    "id": 66532962,
+    "name": "Magistus Chorozo",
+    "type": "fusion",
+    "url": "https://ygoprodeck.com/card/magistus-chorozo-14564",
+    "archetype": "Magistus",
+    "image": "https://images.ygoprodeck.com/images/cards_small/66532962.jpg",
+    "points": 33
   },
   {
     "id": 65514302,
@@ -3768,7 +4236,7 @@
     "url": "https://ygoprodeck.com/card/magnet-bonding-15364",
     "archetype": "Bonding",
     "image": "https://images.ygoprodeck.com/images/cards_small/65514302.jpg",
-    "points": 5
+    "points": 7
   },
   {
     "id": 33746252,
@@ -3778,6 +4246,15 @@
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/33746252.jpg",
     "points": 100
+  },
+  {
+    "id": 5125629,
+    "name": "Malefic Paradigm Shift",
+    "type": "trap",
+    "url": "https://ygoprodeck.com/card/malefic-paradigm-shift-15570",
+    "archetype": "Malefic",
+    "image": "https://images.ygoprodeck.com/images/cards_small/5125629.jpg",
+    "points": 1
   },
   {
     "id": 95492061,
@@ -3798,6 +4275,15 @@
     "points": 100
   },
   {
+    "id": 59138498,
+    "name": "Martyr of the Sacred Beasts",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/martyr-of-the-sacred-beasts-15599",
+    "archetype": "Phantasm",
+    "image": "https://images.ygoprodeck.com/images/cards_small/59138498.jpg",
+    "points": 3
+  },
+  {
     "id": 58481572,
     "name": "Masked HERO Dark Law",
     "type": "fusion",
@@ -3805,6 +4291,15 @@
     "archetype": "HERO",
     "image": "https://images.ygoprodeck.com/images/cards_small/58481572.jpg",
     "points": 70
+  },
+  {
+    "id": 66206748,
+    "name": "Masked HERO Fountain",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/masked-hero-fountain-15432",
+    "archetype": "Masked HERO",
+    "image": "https://images.ygoprodeck.com/images/cards_small/66206748.jpg",
+    "points": 3
   },
   {
     "id": 6855503,
@@ -3823,15 +4318,6 @@
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/34906152.jpg",
     "points": 100
-  },
-  {
-    "id": 21377582,
-    "name": "Master Peace, the True Dracoslaying King",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/master-peace-the-true-dracoslaying-king-8374",
-    "archetype": "True Draco",
-    "image": "https://images.ygoprodeck.com/images/cards_small/21377582.jpg",
-    "points": 33
   },
   {
     "id": 36521307,
@@ -3865,9 +4351,9 @@
     "name": "Medius the Pure",
     "type": "effect",
     "url": "https://ygoprodeck.com/card/medius-the-pure-15059",
-    "archetype": null,
+    "archetype": "Medius",
     "image": "https://images.ygoprodeck.com/images/cards_small/97556336.jpg",
-    "points": 5
+    "points": 7
   },
   {
     "id": 29876299,
@@ -3876,16 +4362,7 @@
     "url": "https://ygoprodeck.com/card/megalith-anastasis-15120",
     "archetype": "Megalith",
     "image": "https://images.ygoprodeck.com/images/cards_small/29876299.jpg",
-    "points": 33
-  },
-  {
-    "id": 76981308,
-    "name": "Melffy Staring Contest",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/melffy-staring-contest-13192",
-    "archetype": "Melffy",
-    "image": "https://images.ygoprodeck.com/images/cards_small/76981308.jpg",
-    "points": 2
+    "points": 22
   },
   {
     "id": 14529511,
@@ -3978,6 +4455,15 @@
     "points": 10
   },
   {
+    "id": 38114652,
+    "name": "Mikumari the Banisher Ashtra",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/mikumari-the-banisher-ashtra-15791",
+    "archetype": "Ashtra",
+    "image": "https://images.ygoprodeck.com/images/cards_small/38114652.jpg",
+    "points": 5
+  },
+  {
     "id": 37613663,
     "name": "Millennium Ankh",
     "type": "spell",
@@ -3985,15 +4471,6 @@
     "archetype": "Millennium",
     "image": "https://images.ygoprodeck.com/images/cards_small/37613663.jpg",
     "points": 3
-  },
-  {
-    "id": 86809440,
-    "name": "Mimighoul Dungeon",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/mimighoul-dungeon-14605",
-    "archetype": "Mimighoul",
-    "image": "https://images.ygoprodeck.com/images/cards_small/86809440.jpg",
-    "points": 5
   },
   {
     "id": 68937720,
@@ -4005,13 +4482,22 @@
     "points": 100
   },
   {
-    "id": 96782886,
-    "name": "Mind Master",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/mind-master-8051",
+    "id": 34298391,
+    "name": "Mind Scan",
+    "type": "trap",
+    "url": "https://ygoprodeck.com/card/mind-scan-15735",
     "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/96782886.jpg",
-    "points": 1
+    "image": "https://images.ygoprodeck.com/images/cards_small/34298391.jpg",
+    "points": 50
+  },
+  {
+    "id": 24749710,
+    "name": "Mind Shuffle",
+    "type": "trap",
+    "url": "https://ygoprodeck.com/card/mind-shuffle-15552",
+    "archetype": "Light and Darkness Ritual",
+    "image": "https://images.ygoprodeck.com/images/cards_small/24749710.jpg",
+    "points": 40
   },
   {
     "id": 30875635,
@@ -4038,7 +4524,16 @@
     "url": "https://ygoprodeck.com/card/miscellaneousaurus-3272",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/38572779.jpg",
-    "points": 67
+    "points": 51
+  },
+  {
+    "id": 29587993,
+    "name": "Mist Valley Apex Avian",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/mist-valley-apex-avian-2505",
+    "archetype": "Mist Valley",
+    "image": "https://images.ygoprodeck.com/images/cards_small/29587993.jpg",
+    "points": 20
   },
   {
     "id": 59305593,
@@ -4086,13 +4581,31 @@
     "points": 51
   },
   {
+    "id": 80843006,
+    "name": "Mixousia the Confounder",
+    "type": "fusion",
+    "url": "https://ygoprodeck.com/card/mixousia-the-confounder-15798",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/80843006.jpg",
+    "points": 3
+  },
+  {
+    "id": 37092104,
+    "name": "Monster Arms of Atlantis",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/monster-arms-of-atlantis-15778",
+    "archetype": "Atlantis, City of the Sea Dragon",
+    "image": "https://images.ygoprodeck.com/images/cards_small/37092104.jpg",
+    "points": 10
+  },
+  {
     "id": 43040603,
     "name": "Monster Gate",
     "type": "spell",
     "url": "https://ygoprodeck.com/card/monster-gate-3672",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/43040603.jpg",
-    "points": 50
+    "points": 10
   },
   {
     "id": 83764719,
@@ -4101,16 +4614,7 @@
     "url": "https://ygoprodeck.com/card/monster-reborn-7027",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/83764719.jpg",
-    "points": 3
-  },
-  {
-    "id": 33508719,
-    "name": "Morphing Jar",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/morphing-jar-2843",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/33508719.jpg",
-    "points": 33
+    "points": 2
   },
   {
     "id": 38082437,
@@ -4120,6 +4624,15 @@
     "archetype": "Morphtronic",
     "image": "https://images.ygoprodeck.com/images/cards_small/38082437.jpg",
     "points": 55
+  },
+  {
+    "id": 15415552,
+    "name": "Mortilux Heruvur",
+    "type": "xyz",
+    "url": "https://ygoprodeck.com/card/mortilux-heruvur-15810",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/15415552.jpg",
+    "points": 15
   },
   {
     "id": 13959634,
@@ -4137,7 +4650,7 @@
     "url": "https://ygoprodeck.com/card/mudora-the-sword-oracle-13194",
     "archetype": "Exchange of the Spirit",
     "image": "https://images.ygoprodeck.com/images/cards_small/99937011.jpg",
-    "points": 2
+    "points": 3
   },
   {
     "id": 54757758,
@@ -4209,7 +4722,7 @@
     "url": "https://ygoprodeck.com/card/n-as-h-knight-12846",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/34876719.jpg",
-    "points": 13
+    "points": 7
   },
   {
     "id": 1984618,
@@ -4218,16 +4731,7 @@
     "url": "https://ygoprodeck.com/card/nadir-servant-11096",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/1984618.jpg",
-    "points": 20
-  },
-  {
-    "id": 2956282,
-    "name": "Naturia Barkion",
-    "type": "synchro",
-    "url": "https://ygoprodeck.com/card/naturia-barkion-263",
-    "archetype": "Naturia",
-    "image": "https://images.ygoprodeck.com/images/cards_small/2956282.jpg",
-    "points": 10
+    "points": 16
   },
   {
     "id": 33198837,
@@ -4236,7 +4740,7 @@
     "url": "https://ygoprodeck.com/card/naturia-beast-2820",
     "archetype": "Naturia",
     "image": "https://images.ygoprodeck.com/images/cards_small/33198837.jpg",
-    "points": 50
+    "points": 100
   },
   {
     "id": 99916754,
@@ -4254,7 +4758,7 @@
     "url": "https://ygoprodeck.com/card/necrovalley-4039",
     "archetype": "Gravekeeper's",
     "image": "https://images.ygoprodeck.com/images/cards_small/47355498.jpg",
-    "points": 25
+    "points": 10
   },
   {
     "id": 38411870,
@@ -4266,13 +4770,31 @@
     "points": 0
   },
   {
+    "id": 26674724,
+    "name": "Nekroz of Brionac",
+    "type": "ritual",
+    "url": "https://ygoprodeck.com/card/nekroz-of-brionac-2287",
+    "archetype": "Nekroz",
+    "image": "https://images.ygoprodeck.com/images/cards_small/26674724.jpg",
+    "points": 5
+  },
+  {
+    "id": 28331069,
+    "name": "Neo Galaxy-Eyes Photon Dragon - Photon Howling",
+    "type": "xyz",
+    "url": "https://ygoprodeck.com/card/neo-galaxy-eyes-photon-dragon-photon-howling-15634",
+    "archetype": "Galaxy",
+    "image": "https://images.ygoprodeck.com/images/cards_small/28331069.jpg",
+    "points": 20
+  },
+  {
     "id": 21565445,
     "name": "Neptabyss, the Atlantean Prince",
     "type": "effect",
     "url": "https://ygoprodeck.com/card/neptabyss-the-atlantean-prince-1858",
     "archetype": "Atlantean",
     "image": "https://images.ygoprodeck.com/images/cards_small/21565445.jpg",
-    "points": 33
+    "points": 20
   },
   {
     "id": 53589300,
@@ -4281,7 +4803,7 @@
     "url": "https://ygoprodeck.com/card/nerva-the-power-patron-of-creation-15056",
     "archetype": "Power Patron",
     "image": "https://images.ygoprodeck.com/images/cards_small/53589300.jpg",
-    "points": 6
+    "points": 15
   },
   {
     "id": 27204311,
@@ -4290,7 +4812,7 @@
     "url": "https://ygoprodeck.com/card/nibiru-the-primal-being-10564",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/27204311.jpg",
-    "points": 8
+    "points": 7
   },
   {
     "id": 58143852,
@@ -4299,7 +4821,16 @@
     "url": "https://ygoprodeck.com/card/nightmare-apprentice-14360",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/58143852.jpg",
-    "points": 20
+    "points": 15
+  },
+  {
+    "id": 25224340,
+    "name": "Nightmare Hands",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/nightmare-hands-15349",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/25224340.jpg",
+    "points": 10
   },
   {
     "id": 93729896,
@@ -4308,7 +4839,7 @@
     "url": "https://ygoprodeck.com/card/nightmare-throne-14342",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/93729896.jpg",
-    "points": 13
+    "points": 1
   },
   {
     "id": 55920742,
@@ -4317,7 +4848,7 @@
     "url": "https://ygoprodeck.com/card/noh-p-u-n-k-foxy-tune-12504",
     "archetype": "P.U.N.K.",
     "image": "https://images.ygoprodeck.com/images/cards_small/55920742.jpg",
-    "points": 7
+    "points": 5
   },
   {
     "id": 75046994,
@@ -4335,16 +4866,7 @@
     "url": "https://ygoprodeck.com/card/number-1-infection-buzzking-13984",
     "archetype": "Number",
     "image": "https://images.ygoprodeck.com/images/cards_small/10666000.jpg",
-    "points": 85
-  },
-  {
-    "id": 15232745,
-    "name": "Number 1: Numeron Gate Ekam",
-    "type": "xyz",
-    "url": "https://ygoprodeck.com/card/number-1-numeron-gate-ekam-11176",
-    "archetype": "Numeron",
-    "image": "https://images.ygoprodeck.com/images/cards_small/15232745.jpg",
-    "points": 10
+    "points": 40
   },
   {
     "id": 57314798,
@@ -4354,6 +4876,15 @@
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/57314798.jpg",
     "points": 21
+  },
+  {
+    "id": 16908882,
+    "name": "Number 104: Masquerade V",
+    "type": "xyz",
+    "url": "https://ygoprodeck.com/card/number-104-masquerade-v-15847",
+    "archetype": "Masquerade",
+    "image": "https://images.ygoprodeck.com/images/cards_small/16908882.jpg",
+    "points": 20
   },
   {
     "id": 63746411,
@@ -4374,31 +4905,13 @@
     "points": 100
   },
   {
-    "id": 42230449,
-    "name": "Number 2: Numeron Gate Dve",
-    "type": "xyz",
-    "url": "https://ygoprodeck.com/card/number-2-numeron-gate-dve-11175",
-    "archetype": "Numeron",
-    "image": "https://images.ygoprodeck.com/images/cards_small/42230449.jpg",
-    "points": 10
-  },
-  {
     "id": 4997565,
     "name": "Number 3: Cicada King",
     "type": "xyz",
     "url": "https://ygoprodeck.com/card/number-3-cicada-king-11257",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/4997565.jpg",
-    "points": 10
-  },
-  {
-    "id": 78625448,
-    "name": "Number 3: Numeron Gate Trini",
-    "type": "xyz",
-    "url": "https://ygoprodeck.com/card/number-3-numeron-gate-trini-11174",
-    "archetype": "Numeron",
-    "image": "https://images.ygoprodeck.com/images/cards_small/78625448.jpg",
-    "points": 10
+    "points": 11
   },
   {
     "id": 63767246,
@@ -4419,13 +4932,13 @@
     "points": 80
   },
   {
-    "id": 4019153,
-    "name": "Number 4: Numeron Gate Catvari",
+    "id": 76504386,
+    "name": "Number 39: Utopia, Emissary of Light",
     "type": "xyz",
-    "url": "https://ygoprodeck.com/card/number-4-numeron-gate-catvari-11173",
-    "archetype": "Numeron",
-    "image": "https://images.ygoprodeck.com/images/cards_small/4019153.jpg",
-    "points": 10
+    "url": "https://ygoprodeck.com/card/number-39-utopia-emissary-of-light-15586",
+    "archetype": "Number",
+    "image": "https://images.ygoprodeck.com/images/cards_small/76504386.jpg",
+    "points": 5
   },
   {
     "id": 75433814,
@@ -4470,7 +4983,7 @@
     "url": "https://ygoprodeck.com/card/number-60-dugares-the-timeless-10322",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/66011101.jpg",
-    "points": 10
+    "points": 22
   },
   {
     "id": 35772782,
@@ -4479,7 +4992,7 @@
     "url": "https://ygoprodeck.com/card/number-67-pair-a-dice-smasher-9522",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/35772782.jpg",
-    "points": 67
+    "points": 100
   },
   {
     "id": 2407234,
@@ -4497,7 +5010,7 @@
     "url": "https://ygoprodeck.com/card/number-75-bamboozling-gossip-shadow-9491",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/71166481.jpg",
-    "points": 70
+    "points": 22
   },
   {
     "id": 63504681,
@@ -4515,7 +5028,7 @@
     "url": "https://ygoprodeck.com/card/number-89-diablosis-the-mind-hacker-8897",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/95474755.jpg",
-    "points": 85
+    "points": 40
   },
   {
     "id": 8165596,
@@ -4524,7 +5037,7 @@
     "url": "https://ygoprodeck.com/card/number-90-galaxy-eyes-photon-lord-9357",
     "archetype": "Galaxy-Eyes",
     "image": "https://images.ygoprodeck.com/images/cards_small/8165596.jpg",
-    "points": 10
+    "points": 11
   },
   {
     "id": 58820923,
@@ -4554,15 +5067,6 @@
     "points": 80
   },
   {
-    "id": 79747096,
-    "name": "Number C1: Numeron Chaos Gate Sunya",
-    "type": "xyz",
-    "url": "https://ygoprodeck.com/card/number-c1-numeron-chaos-gate-sunya-11177",
-    "archetype": "Numeron",
-    "image": "https://images.ygoprodeck.com/images/cards_small/79747096.jpg",
-    "points": 10
-  },
-  {
     "id": 69170557,
     "name": "Number C40: Gimmick Puppet of Dark Strings",
     "type": "xyz",
@@ -4572,13 +5076,22 @@
     "points": 50
   },
   {
+    "id": 32559361,
+    "name": "Number C9: Chaos Dyson Sphere",
+    "type": "xyz",
+    "url": "https://ygoprodeck.com/card/number-c9-chaos-dyson-sphere-2770",
+    "archetype": "Chaos",
+    "image": "https://images.ygoprodeck.com/images/cards_small/32559361.jpg",
+    "points": 100
+  },
+  {
     "id": 26973555,
     "name": "Number F0: Utopic Draco Future",
     "type": "xyz",
     "url": "https://ygoprodeck.com/card/number-f0-utopic-draco-future-10724",
     "archetype": "Utopia",
     "image": "https://images.ygoprodeck.com/images/cards_small/26973555.jpg",
-    "points": 25
+    "points": 33
   },
   {
     "id": 41522092,
@@ -4587,7 +5100,7 @@
     "url": "https://ygoprodeck.com/card/number-f0-utopic-future-zexal-15096",
     "archetype": "Number",
     "image": "https://images.ygoprodeck.com/images/cards_small/41522092.jpg",
-    "points": 5
+    "points": 15
   },
   {
     "id": 52653092,
@@ -4605,7 +5118,7 @@
     "url": "https://ygoprodeck.com/card/numbers-eveil-12952",
     "archetype": "Number",
     "image": "https://images.ygoprodeck.com/images/cards_small/20994205.jpg",
-    "points": 70
+    "points": 80
   },
   {
     "id": 77402960,
@@ -4614,16 +5127,7 @@
     "url": "https://ygoprodeck.com/card/numeron-calling-11179",
     "archetype": "Numeron",
     "image": "https://images.ygoprodeck.com/images/cards_small/77402960.jpg",
-    "points": 30
-  },
-  {
-    "id": 41418852,
-    "name": "Numeron Network",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/numeron-network-11180",
-    "archetype": "Numeron",
-    "image": "https://images.ygoprodeck.com/images/cards_small/41418852.jpg",
-    "points": 33
+    "points": 80
   },
   {
     "id": 72537897,
@@ -4632,7 +5136,7 @@
     "url": "https://ygoprodeck.com/card/obedience-schooled-6088",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/72537897.jpg",
-    "points": 40
+    "points": 33
   },
   {
     "id": 19230408,
@@ -4650,7 +5154,7 @@
     "url": "https://ygoprodeck.com/card/ohime-the-manifested-mikanko-13443",
     "archetype": "Mikanko",
     "image": "https://images.ygoprodeck.com/images/cards_small/81260679.jpg",
-    "points": 33
+    "points": 11
   },
   {
     "id": 14470845,
@@ -4695,7 +5199,16 @@
     "url": "https://ygoprodeck.com/card/onomatopaira-576",
     "archetype": "Dododo",
     "image": "https://images.ygoprodeck.com/images/cards_small/6595475.jpg",
-    "points": 33
+    "points": 22
+  },
+  {
+    "id": 85119159,
+    "name": "Onomatopickup",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/onomatopickup-10701",
+    "archetype": "Onomat",
+    "image": "https://images.ygoprodeck.com/images/cards_small/85119159.jpg",
+    "points": 11
   },
   {
     "id": 89023486,
@@ -4716,13 +5229,22 @@
     "points": 100
   },
   {
+    "id": 613496,
+    "name": "Over Tuning",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/over-tuning-15421",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/613496.jpg",
+    "points": 10
+  },
+  {
     "id": 28403802,
     "name": "P.U.N.K. JAM Dragon Drive",
     "type": "synchro",
     "url": "https://ygoprodeck.com/card/p-u-n-k-jam-dragon-drive-13155",
     "archetype": "P.U.N.K.",
     "image": "https://images.ygoprodeck.com/images/cards_small/28403802.jpg",
-    "points": 15
+    "points": 13
   },
   {
     "id": 74191942,
@@ -4731,7 +5253,16 @@
     "url": "https://ygoprodeck.com/card/painful-choice-6240",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/74191942.jpg",
-    "points": 95
+    "points": 100
+  },
+  {
+    "id": 7293697,
+    "name": "Perfect Toon World",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/perfect-toon-world-15654",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/7293697.jpg",
+    "points": 15
   },
   {
     "id": 95113856,
@@ -4758,7 +5289,16 @@
     "url": "https://ygoprodeck.com/card/phantom-of-yubel-14404",
     "archetype": "Phantom Knights",
     "image": "https://images.ygoprodeck.com/images/cards_small/80453041.jpg",
-    "points": 88
+    "points": 100
+  },
+  {
+    "id": 82344137,
+    "name": "Phara the Primordial Goddess",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/phara-the-primordial-goddess-15710",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/82344137.jpg",
+    "points": 20
   },
   {
     "id": 45742626,
@@ -4767,7 +5307,16 @@
     "url": "https://ygoprodeck.com/card/pilgrim-reaper-3897",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/45742626.jpg",
-    "points": 50
+    "points": 30
+  },
+  {
+    "id": 33907039,
+    "name": "Piri Reis Map",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/piri-reis-map-12325",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/33907039.jpg",
+    "points": 11
   },
   {
     "id": 97526666,
@@ -4776,7 +5325,7 @@
     "url": "https://ygoprodeck.com/card/planet-pathfinder-8109",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/97526666.jpg",
-    "points": 3
+    "points": 4
   },
   {
     "id": 67169062,
@@ -4794,7 +5343,7 @@
     "url": "https://ygoprodeck.com/card/pot-of-desires-2990",
     "archetype": "Greed",
     "image": "https://images.ygoprodeck.com/images/cards_small/35261759.jpg",
-    "points": 10
+    "points": 7
   },
   {
     "id": 98645731,
@@ -4821,7 +5370,7 @@
     "url": "https://ygoprodeck.com/card/pot-of-greed-4698",
     "archetype": "Greed",
     "image": "https://images.ygoprodeck.com/images/cards_small/55144522.jpg",
-    "points": 30
+    "points": 20
   },
   {
     "id": 84211599,
@@ -4830,7 +5379,16 @@
     "url": "https://ygoprodeck.com/card/pot-of-prosperity-11636",
     "archetype": "Greed",
     "image": "https://images.ygoprodeck.com/images/cards_small/84211599.jpg",
-    "points": 40
+    "points": 25
+  },
+  {
+    "id": 98476659,
+    "name": "Pot of Sloth",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/pot-of-sloth-15711",
+    "archetype": "Greed",
+    "image": "https://images.ygoprodeck.com/images/cards_small/98476659.jpg",
+    "points": 11
   },
   {
     "id": 19434243,
@@ -4839,7 +5397,7 @@
     "url": "https://ygoprodeck.com/card/power-vice-dragon-15521",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/19434243.jpg",
-    "points": 6
+    "points": 5
   },
   {
     "id": 67234805,
@@ -4855,7 +5413,7 @@
     "name": "Pre-Preparation of Rites",
     "type": "spell",
     "url": "https://ygoprodeck.com/card/pre-preparation-of-rites-1126",
-    "archetype": null,
+    "archetype": "Rites",
     "image": "https://images.ygoprodeck.com/images/cards_small/13048472.jpg",
     "points": 10
   },
@@ -4866,7 +5424,7 @@
     "url": "https://ygoprodeck.com/card/premature-burial-5948",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/70828912.jpg",
-    "points": 2
+    "points": 1
   },
   {
     "id": 96729612,
@@ -4884,7 +5442,7 @@
     "url": "https://ygoprodeck.com/card/pressured-planet-wraitsoth-13492",
     "archetype": "Broken World",
     "image": "https://images.ygoprodeck.com/images/cards_small/71832012.jpg",
-    "points": 33
+    "points": 13
   },
   {
     "id": 85692042,
@@ -4902,7 +5460,7 @@
     "url": "https://ygoprodeck.com/card/primeval-planet-perlereino-13195",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/77103950.jpg",
-    "points": 50
+    "points": 13
   },
   {
     "id": 49729312,
@@ -4920,7 +5478,7 @@
     "url": "https://ygoprodeck.com/card/primite-lordly-lode-14548",
     "archetype": "Primite",
     "image": "https://images.ygoprodeck.com/images/cards_small/56506740.jpg",
-    "points": 33
+    "points": 13
   },
   {
     "id": 43711255,
@@ -4947,7 +5505,7 @@
     "url": "https://ygoprodeck.com/card/psi-blocker-2495",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/29417188.jpg",
-    "points": 61
+    "points": 100
   },
   {
     "id": 74203495,
@@ -4992,7 +5550,7 @@
     "url": "https://ygoprodeck.com/card/psychic-end-punisher-12992",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/60465049.jpg",
-    "points": 20
+    "points": 11
   },
   {
     "id": 25550531,
@@ -5001,7 +5559,7 @@
     "url": "https://ygoprodeck.com/card/purery-13446",
     "archetype": "Purrely",
     "image": "https://images.ygoprodeck.com/images/cards_small/25550531.jpg",
-    "points": 10
+    "points": 3
   },
   {
     "id": 82105704,
@@ -5010,7 +5568,7 @@
     "url": "https://ygoprodeck.com/card/purrely-happy-memory-13448",
     "archetype": "Purrely",
     "image": "https://images.ygoprodeck.com/images/cards_small/82105704.jpg",
-    "points": 2
+    "points": 1
   },
   {
     "id": 21347668,
@@ -5019,15 +5577,6 @@
     "url": "https://ygoprodeck.com/card/purrely-sleepy-memory-13661",
     "archetype": "Purrely",
     "image": "https://images.ygoprodeck.com/images/cards_small/21347668.jpg",
-    "points": 10
-  },
-  {
-    "id": 79933029,
-    "name": "Purrelyly",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/purrelyly-13659",
-    "archetype": "Purrely",
-    "image": "https://images.ygoprodeck.com/images/cards_small/79933029.jpg",
     "points": 5
   },
   {
@@ -5055,7 +5604,7 @@
     "url": "https://ygoprodeck.com/card/quick-launch-8842",
     "archetype": "Rokket",
     "image": "https://images.ygoprodeck.com/images/cards_small/31443476.jpg",
-    "points": 25
+    "points": 20
   },
   {
     "id": 74875003,
@@ -5082,7 +5631,7 @@
     "url": "https://ygoprodeck.com/card/radiant-typhoon-chant-15119",
     "archetype": "Radiant Typhoon",
     "image": "https://images.ygoprodeck.com/images/cards_small/67115133.jpg",
-    "points": 10
+    "points": 4
   },
   {
     "id": 54143349,
@@ -5091,7 +5640,7 @@
     "url": "https://ygoprodeck.com/card/radiant-typhoon-eldam-15124",
     "archetype": "Radiant Typhoon",
     "image": "https://images.ygoprodeck.com/images/cards_small/54143349.jpg",
-    "points": 7
+    "points": 4
   },
   {
     "id": 16922142,
@@ -5100,7 +5649,16 @@
     "url": "https://ygoprodeck.com/card/radiant-typhoon-krosea-15117",
     "archetype": "Radiant Typhoon",
     "image": "https://images.ygoprodeck.com/images/cards_small/16922142.jpg",
-    "points": 7
+    "points": 18
+  },
+  {
+    "id": 80538047,
+    "name": "Radiant Typhoon Swen",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/radiant-typhoon-swen-15125",
+    "archetype": "Radiant Typhoon",
+    "image": "https://images.ygoprodeck.com/images/cards_small/80538047.jpg",
+    "points": 4
   },
   {
     "id": 20508881,
@@ -5109,6 +5667,15 @@
     "url": "https://ygoprodeck.com/card/radiant-typhoon-vision-15116",
     "archetype": "Radiant Typhoon",
     "image": "https://images.ygoprodeck.com/images/cards_small/20508881.jpg",
+    "points": 7
+  },
+  {
+    "id": 24461358,
+    "name": "Ragged Records of Rites",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/ragged-records-of-rites-15694",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/24461358.jpg",
     "points": 10
   },
   {
@@ -5139,6 +5706,15 @@
     "points": 2
   },
   {
+    "id": 32236916,
+    "name": "Rainbow Bridge Bifrost",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/rainbow-bridge-bifrost-15569",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/32236916.jpg",
+    "points": 10
+  },
+  {
     "id": 5611760,
     "name": "Rainbow Bridge of Salvation",
     "type": "trap",
@@ -5146,6 +5722,15 @@
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/5611760.jpg",
     "points": 0
+  },
+  {
+    "id": 69327790,
+    "name": "Raiza the Mega Monarch",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/raiza-the-mega-monarch-5834",
+    "archetype": "Monarch",
+    "image": "https://images.ygoprodeck.com/images/cards_small/69327790.jpg",
+    "points": 13
   },
   {
     "id": 57734012,
@@ -5307,7 +5892,16 @@
     "url": "https://ygoprodeck.com/card/reasoning-4982",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/58577036.jpg",
-    "points": 50
+    "points": 11
+  },
+  {
+    "id": 65541655,
+    "name": "Red Nova Dragon - Burning Soul",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/red-nova-dragon-burning-soul-15643",
+    "archetype": "Cosmic Synchro Monster",
+    "image": "https://images.ygoprodeck.com/images/cards_small/65541655.jpg",
+    "points": 20
   },
   {
     "id": 23002292,
@@ -5344,15 +5938,6 @@
     "archetype": "Red-Eyes",
     "image": "https://images.ygoprodeck.com/images/cards_small/44405066.jpg",
     "points": 1
-  },
-  {
-    "id": 90411554,
-    "name": "Redox, Dragon Ruler of Boulders",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/redox-dragon-ruler-of-boulders-7551",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/90411554.jpg",
-    "points": 5
   },
   {
     "id": 31786838,
@@ -5400,6 +5985,24 @@
     "points": 3
   },
   {
+    "id": 96228804,
+    "name": "Regulus, the Prince of Endymion",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/regulus-the-prince-of-endymion-15412",
+    "archetype": "Endymion",
+    "image": "https://images.ygoprodeck.com/images/cards_small/96228804.jpg",
+    "points": 3
+  },
+  {
+    "id": 67803035,
+    "name": "Reincarnation of the Unchained",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/reincarnation-of-the-unchained-15763",
+    "archetype": "Unchained",
+    "image": "https://images.ygoprodeck.com/images/cards_small/67803035.jpg",
+    "points": 7
+  },
+  {
     "id": 32807846,
     "name": "Reinforcement of the Army",
     "type": "spell",
@@ -5409,31 +6012,13 @@
     "points": 18
   },
   {
-    "id": 65734501,
-    "name": "Rescue-ACE Air Lifter",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/rescue-ace-air-lifter-13388",
-    "archetype": "Rescue-ACE",
-    "image": "https://images.ygoprodeck.com/images/cards_small/65734501.jpg",
-    "points": 3
-  },
-  {
     "id": 38339996,
     "name": "Rescue-ACE Impulse",
     "type": "effect",
     "url": "https://ygoprodeck.com/card/rescue-ace-impulse-13393",
     "archetype": "Rescue-ACE",
     "image": "https://images.ygoprodeck.com/images/cards_small/38339996.jpg",
-    "points": 5
-  },
-  {
-    "id": 41443249,
-    "name": "Rescue-ACE Preventer",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/rescue-ace-preventer-13889",
-    "archetype": "Rescue-ACE",
-    "image": "https://images.ygoprodeck.com/images/cards_small/41443249.jpg",
-    "points": 7
+    "points": 1
   },
   {
     "id": 46502744,
@@ -5451,16 +6036,7 @@
     "url": "https://ygoprodeck.com/card/return-from-the-different-dimension-2324",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/27174286.jpg",
-    "points": 20
-  },
-  {
-    "id": 6853254,
-    "name": "Return of the Dragon Lords",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/return-of-the-dragon-lords-592",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/6853254.jpg",
-    "points": 3
+    "points": 10
   },
   {
     "id": 5990062,
@@ -5481,15 +6057,6 @@
     "points": 1
   },
   {
-    "id": 14513016,
-    "name": "Ritual Beast Tamer Elder",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/ritual-beast-tamer-elder-1241",
-    "archetype": "Ritual Beast",
-    "image": "https://images.ygoprodeck.com/images/cards_small/14513016.jpg",
-    "points": 3
-  },
-  {
     "id": 90846359,
     "name": "Rivalry of Warlords",
     "type": "trap",
@@ -5505,7 +6072,7 @@
     "url": "https://ygoprodeck.com/card/ronintoadin-116",
     "archetype": "Frog",
     "image": "https://images.ygoprodeck.com/images/cards_small/1357146.jpg",
-    "points": 60
+    "points": 51
   },
   {
     "id": 58769832,
@@ -5550,7 +6117,7 @@
     "url": "https://ygoprodeck.com/card/runick-tip-13083",
     "archetype": "Runick",
     "image": "https://images.ygoprodeck.com/images/cards_small/31562086.jpg",
-    "points": 10
+    "points": 3
   },
   {
     "id": 34909328,
@@ -5569,6 +6136,24 @@
     "archetype": "Ryzeal",
     "image": "https://images.ygoprodeck.com/images/cards_small/7511613.jpg",
     "points": 20
+  },
+  {
+    "id": 38776201,
+    "name": "Sacred Beasts Released",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/sacred-beasts-released-15598",
+    "archetype": "Phantasm",
+    "image": "https://images.ygoprodeck.com/images/cards_small/38776201.jpg",
+    "points": 33
+  },
+  {
+    "id": 3441553,
+    "name": "Sacred Beasts Skyfall",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/sacred-beasts-skyfall-15830",
+    "archetype": "Sacred Beast",
+    "image": "https://images.ygoprodeck.com/images/cards_small/3441553.jpg",
+    "points": 10
   },
   {
     "id": 64964750,
@@ -5595,7 +6180,7 @@
     "url": "https://ygoprodeck.com/card/sangen-kaimen-14280",
     "archetype": "Sangen",
     "image": "https://images.ygoprodeck.com/images/cards_small/66730191.jpg",
-    "points": 50
+    "points": 51
   },
   {
     "id": 30336082,
@@ -5622,7 +6207,7 @@
     "url": "https://ygoprodeck.com/card/sauravis-the-ancient-and-ascended-427",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/4810828.jpg",
-    "points": 3
+    "points": 1
   },
   {
     "id": 18294799,
@@ -5658,7 +6243,7 @@
     "url": "https://ygoprodeck.com/card/sengenjin-wakes-from-a-millennium-14390",
     "archetype": "Millennium",
     "image": "https://images.ygoprodeck.com/images/cards_small/38775407.jpg",
-    "points": 33
+    "points": 13
   },
   {
     "id": 23401839,
@@ -5676,7 +6261,7 @@
     "url": "https://ygoprodeck.com/card/set-rotation-8558",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/73468603.jpg",
-    "points": 33
+    "points": 25
   },
   {
     "id": 7477101,
@@ -5685,7 +6270,7 @@
     "url": "https://ygoprodeck.com/card/seventh-tachyon-14499",
     "archetype": "Seventh",
     "image": "https://images.ygoprodeck.com/images/cards_small/7477101.jpg",
-    "points": 11
+    "points": 7
   },
   {
     "id": 44394295,
@@ -5715,13 +6300,13 @@
     "points": 1
   },
   {
-    "id": 54031490,
-    "name": "Shien's Smoke Signal",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/shien-s-smoke-signal-4600",
-    "archetype": "Six Samurai",
-    "image": "https://images.ygoprodeck.com/images/cards_small/54031490.jpg",
-    "points": 20
+    "id": 74212164,
+    "name": "Sharna, the Blade of Raise Moon",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/sharna-the-blade-of-raise-moon-15892",
+    "archetype": "Raise Moon",
+    "image": "https://images.ygoprodeck.com/images/cards_small/74212164.jpg",
+    "points": 4
   },
   {
     "id": 12197223,
@@ -5731,6 +6316,15 @@
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/12197223.jpg",
     "points": 10
+  },
+  {
+    "id": 3064783,
+    "name": "Shining Umbral Horror",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/shining-umbral-horror-15849",
+    "archetype": "Umbral Horror",
+    "image": "https://images.ygoprodeck.com/images/cards_small/3064783.jpg",
+    "points": 2
   },
   {
     "id": 68431965,
@@ -5766,7 +6360,7 @@
     "url": "https://ygoprodeck.com/card/silvy-of-the-white-forest-14446",
     "archetype": "White Forest",
     "image": "https://images.ygoprodeck.com/images/cards_small/98385955.jpg",
-    "points": 5
+    "points": 7
   },
   {
     "id": 24081957,
@@ -5793,7 +6387,7 @@
     "url": "https://ygoprodeck.com/card/sixth-sense-295",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/3280747.jpg",
-    "points": 65
+    "points": 15
   },
   {
     "id": 82732705,
@@ -5805,13 +6399,22 @@
     "points": 100
   },
   {
+    "id": 24088928,
+    "name": "Skull Archfiend of Chaos",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/skull-archfiend-of-chaos-15561",
+    "archetype": "Light and Darkness Ritual",
+    "image": "https://images.ygoprodeck.com/images/cards_small/24088928.jpg",
+    "points": 33
+  },
+  {
     "id": 67750322,
     "name": "Skull Meister",
     "type": "effect",
     "url": "https://ygoprodeck.com/card/skull-meister-5691",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/67750322.jpg",
-    "points": 0
+    "points": 2
   },
   {
     "id": 99550630,
@@ -5838,7 +6441,7 @@
     "url": "https://ygoprodeck.com/card/sky-striker-mobilize-engage-9320",
     "archetype": "Sky Striker",
     "image": "https://images.ygoprodeck.com/images/cards_small/63166095.jpg",
-    "points": 7
+    "points": 4
   },
   {
     "id": 63789924,
@@ -5847,7 +6450,7 @@
     "url": "https://ygoprodeck.com/card/smoke-grenade-of-the-thief-5387",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/63789924.jpg",
-    "points": 87
+    "points": 100
   },
   {
     "id": 79415624,
@@ -5883,7 +6486,7 @@
     "url": "https://ygoprodeck.com/card/snoww-unlight-of-dark-world-5110",
     "archetype": "Dark World",
     "image": "https://images.ygoprodeck.com/images/cards_small/60228941.jpg",
-    "points": 33
+    "points": 11
   },
   {
     "id": 78114463,
@@ -5901,7 +6504,7 @@
     "url": "https://ygoprodeck.com/card/solemn-judgment-3537",
     "archetype": "Solemn",
     "image": "https://images.ygoprodeck.com/images/cards_small/41420027.jpg",
-    "points": 7
+    "points": 11
   },
   {
     "id": 92512625,
@@ -5919,7 +6522,7 @@
     "url": "https://ygoprodeck.com/card/solemn-strike-3450",
     "archetype": "Solemn",
     "image": "https://images.ygoprodeck.com/images/cards_small/40605147.jpg",
-    "points": 5
+    "points": 7
   },
   {
     "id": 84749824,
@@ -5928,7 +6531,7 @@
     "url": "https://ygoprodeck.com/card/solemn-warning-7107",
     "archetype": "Solemn",
     "image": "https://images.ygoprodeck.com/images/cards_small/84749824.jpg",
-    "points": 5
+    "points": 9
   },
   {
     "id": 58053438,
@@ -5940,13 +6543,22 @@
     "points": 10
   },
   {
+    "id": 45223540,
+    "name": "Sorcerer of the Swamp",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/sorcerer-of-the-swamp-15687",
+    "archetype": "Swamp",
+    "image": "https://images.ygoprodeck.com/images/cards_small/45223540.jpg",
+    "points": 4
+  },
+  {
     "id": 54447022,
     "name": "Soul Charge",
     "type": "spell",
     "url": "https://ygoprodeck.com/card/soul-charge-4632",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/54447022.jpg",
-    "points": 50
+    "points": 25
   },
   {
     "id": 73599290,
@@ -5973,7 +6585,7 @@
     "url": "https://ygoprodeck.com/card/speedroid-terrortop-6822",
     "archetype": "Roid",
     "image": "https://images.ygoprodeck.com/images/cards_small/81275020.jpg",
-    "points": 7
+    "points": 5
   },
   {
     "id": 84636823,
@@ -6000,7 +6612,34 @@
     "url": "https://ygoprodeck.com/card/spell-card-soul-exchange-14402",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/15735108.jpg",
-    "points": 13
+    "points": 11
+  },
+  {
+    "id": 39123673,
+    "name": "Spell Power Attainment",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/spell-power-attainment-15821",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/39123673.jpg",
+    "points": 7
+  },
+  {
+    "id": 38943357,
+    "name": "Spell Power Mastery",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/spell-power-mastery-10161",
+    "archetype": "Endymion",
+    "image": "https://images.ygoprodeck.com/images/cards_small/38943357.jpg",
+    "points": 5
+  },
+  {
+    "id": 77456448,
+    "name": "Spell Shattering Sword",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/spell-shattering-sword-15841",
+    "archetype": "Light and Darkness Ritual",
+    "image": "https://images.ygoprodeck.com/images/cards_small/77456448.jpg",
+    "points": 3
   },
   {
     "id": 3259760,
@@ -6021,49 +6660,31 @@
     "points": 15
   },
   {
-    "id": 23623653,
-    "name": "Spiritual Beast Tamer Lara",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/spiritual-beast-tamer-lara-14253",
-    "archetype": "Ritual Beast",
-    "image": "https://images.ygoprodeck.com/images/cards_small/23623653.jpg",
-    "points": 10
-  },
-  {
     "id": 15443125,
     "name": "Spright Starter",
     "type": "spell",
     "url": "https://ygoprodeck.com/card/spright-starter-13174",
     "archetype": "Spright",
     "image": "https://images.ygoprodeck.com/images/cards_small/15443125.jpg",
+    "points": 11
+  },
+  {
+    "id": 47605577,
+    "name": "Squeeze, the New Moon of Raise Moon",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/squeeze-the-new-moon-of-raise-moon-15890",
+    "archetype": "Raise Moon",
+    "image": "https://images.ygoprodeck.com/images/cards_small/47605577.jpg",
     "points": 10
   },
   {
-    "id": 41371602,
-    "name": "Stand Up Centur-Ion!",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/stand-up-centur-ion-14131",
-    "archetype": "Centur-Ion",
-    "image": "https://images.ygoprodeck.com/images/cards_small/41371602.jpg",
-    "points": 5
-  },
-  {
-    "id": 38331564,
-    "name": "Star Seraph Scepter",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/star-seraph-scepter-3250",
-    "archetype": "Star Seraph",
-    "image": "https://images.ygoprodeck.com/images/cards_small/38331564.jpg",
-    "points": 5
-  },
-  {
-    "id": 91110378,
-    "name": "Star Seraph Sovereignty",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/star-seraph-sovereignty-7606",
-    "archetype": "Star Seraph",
-    "image": "https://images.ygoprodeck.com/images/cards_small/91110378.jpg",
-    "points": 5
+    "id": 76636978,
+    "name": "Stardust Dragon - Victim Sanctuary",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/stardust-dragon-victim-sanctuary-15585",
+    "archetype": "Stardust",
+    "image": "https://images.ygoprodeck.com/images/cards_small/76636978.jpg",
+    "points": 15
   },
   {
     "id": 26268488,
@@ -6075,13 +6696,13 @@
     "points": 21
   },
   {
-    "id": 15381421,
-    "name": "Starliege Seyfert",
+    "id": 13021682,
+    "name": "Starjunk Synchron",
     "type": "effect",
-    "url": "https://ygoprodeck.com/card/starliege-seyfert-10345",
-    "archetype": "Starliege",
-    "image": "https://images.ygoprodeck.com/images/cards_small/15381421.jpg",
-    "points": 33
+    "url": "https://ygoprodeck.com/card/starjunk-synchron-15578",
+    "archetype": "Junk",
+    "image": "https://images.ygoprodeck.com/images/cards_small/13021682.jpg",
+    "points": 1
   },
   {
     "id": 6278008,
@@ -6093,12 +6714,12 @@
     "points": 0
   },
   {
-    "id": 7166709,
-    "name": "Steel-Stringed Sacrifice",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/steel-stringed-sacrifice-15146",
+    "id": 69678646,
+    "name": "Stellarnova Bonds",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/stellarnova-bonds-15400",
     "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/7166709.jpg",
+    "image": "https://images.ygoprodeck.com/images/cards_small/69678646.jpg",
     "points": 3
   },
   {
@@ -6126,16 +6747,7 @@
     "url": "https://ygoprodeck.com/card/substitoad-1775",
     "archetype": "Frog",
     "image": "https://images.ygoprodeck.com/images/cards_small/20663556.jpg",
-    "points": 60
-  },
-  {
-    "id": 16428514,
-    "name": "Subterror Guru",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/subterror-guru-8977",
-    "archetype": "Subterror",
-    "image": "https://images.ygoprodeck.com/images/cards_small/16428514.jpg",
-    "points": 5
+    "points": 51
   },
   {
     "id": 81756619,
@@ -6156,6 +6768,15 @@
     "points": 100
   },
   {
+    "id": 22734799,
+    "name": "Summoner of the Sacred Beasts",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/summoner-of-the-sacred-beasts-15594",
+    "archetype": "Phantasm",
+    "image": "https://images.ygoprodeck.com/images/cards_small/22734799.jpg",
+    "points": 5
+  },
+  {
     "id": 48130397,
     "name": "Super Polymerization",
     "type": "spell",
@@ -6171,7 +6792,7 @@
     "url": "https://ygoprodeck.com/card/super-quantal-mech-king-great-magnus-7047",
     "archetype": "Super Quant",
     "image": "https://images.ygoprodeck.com/images/cards_small/84025439.jpg",
-    "points": 33
+    "points": 51
   },
   {
     "id": 93039339,
@@ -6183,13 +6804,22 @@
     "points": 10
   },
   {
+    "id": 51869363,
+    "name": "Superconductive Plasma Blast",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/superconductive-plasma-blast-15676",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/51869363.jpg",
+    "points": 3
+  },
+  {
     "id": 56910167,
     "name": "Superdreadnought Rail Cannon Gustav Max",
     "type": "xyz",
     "url": "https://ygoprodeck.com/card/superdreadnought-rail-cannon-gustav-max-4849",
     "archetype": "Train",
     "image": "https://images.ygoprodeck.com/images/cards_small/56910167.jpg",
-    "points": 10
+    "points": 51
   },
   {
     "id": 43387895,
@@ -6201,13 +6831,22 @@
     "points": 1
   },
   {
-    "id": 9126351,
-    "name": "Swap Frog",
+    "id": 22912101,
+    "name": "Surge Blitzclique",
     "type": "effect",
-    "url": "https://ygoprodeck.com/card/swap-frog-774",
-    "archetype": "Frog",
-    "image": "https://images.ygoprodeck.com/images/cards_small/9126351.jpg",
-    "points": 33
+    "url": "https://ygoprodeck.com/card/surge-blitzclique-15609",
+    "archetype": "Blitzclique",
+    "image": "https://images.ygoprodeck.com/images/cards_small/22912101.jpg",
+    "points": 4
+  },
+  {
+    "id": 77482666,
+    "name": "Swiftwind Panther Warrior",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/swiftwind-panther-warrior-15750",
+    "archetype": "Warrior",
+    "image": "https://images.ygoprodeck.com/images/cards_small/77482666.jpg",
+    "points": 3
   },
   {
     "id": 35844557,
@@ -6228,31 +6867,13 @@
     "points": 0
   },
   {
-    "id": 56465981,
-    "name": "Swordsoul Emergence",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/swordsoul-emergence-12470",
-    "archetype": "Swordsoul",
-    "image": "https://images.ygoprodeck.com/images/cards_small/56465981.jpg",
-    "points": 2
-  },
-  {
     "id": 69248256,
     "name": "Swordsoul Grandmaster - Chixiao",
     "type": "synchro",
     "url": "https://ygoprodeck.com/card/swordsoul-grandmaster-chixiao-12464",
     "archetype": "Swordsoul",
     "image": "https://images.ygoprodeck.com/images/cards_small/69248256.jpg",
-    "points": 10
-  },
-  {
-    "id": 93490856,
-    "name": "Swordsoul Strategist Longyuan",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/swordsoul-strategist-longyuan-12466",
-    "archetype": "Swordsoul",
-    "image": "https://images.ygoprodeck.com/images/cards_small/93490856.jpg",
-    "points": 1
+    "points": 7
   },
   {
     "id": 96633955,
@@ -6264,13 +6885,22 @@
     "points": 10
   },
   {
+    "id": 49415281,
+    "name": "Synchro Emergency",
+    "type": "trap",
+    "url": "https://ygoprodeck.com/card/synchro-emergency-15568",
+    "archetype": "Synchro",
+    "image": "https://images.ygoprodeck.com/images/cards_small/49415281.jpg",
+    "points": 5
+  },
+  {
     "id": 90953320,
     "name": "T.G. Hyper Librarian",
     "type": "synchro",
     "url": "https://ygoprodeck.com/card/t-g-hyper-librarian-7597",
     "archetype": "T.G.",
     "image": "https://images.ygoprodeck.com/images/cards_small/90953320.jpg",
-    "points": 20
+    "points": 51
   },
   {
     "id": 37961969,
@@ -6318,13 +6948,22 @@
     "points": 50
   },
   {
-    "id": 68392533,
-    "name": "Telekinetic Charging Cell",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/telekinetic-charging-cell-5745",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/68392533.jpg",
-    "points": 100
+    "id": 32289031,
+    "name": "Tellarknight Constellar Delteros",
+    "type": "xyz",
+    "url": "https://ygoprodeck.com/card/tellarknight-constellar-delteros-15401",
+    "archetype": "Constellar",
+    "image": "https://images.ygoprodeck.com/images/cards_small/32289031.jpg",
+    "points": 10
+  },
+  {
+    "id": 60700283,
+    "name": "Tellarknight Cygnian",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/tellarknight-cygnian-15403",
+    "archetype": "Constellar",
+    "image": "https://images.ygoprodeck.com/images/cards_small/60700283.jpg",
+    "points": 6
   },
   {
     "id": 79210531,
@@ -6345,13 +6984,13 @@
     "points": 100
   },
   {
-    "id": 89399912,
-    "name": "Tempest, Dragon Ruler of Storms",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/tempest-dragon-ruler-of-storms-7466",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/89399912.jpg",
-    "points": 5
+    "id": 4026187,
+    "name": "Teller of Fairy Tails",
+    "type": "fusion",
+    "url": "https://ygoprodeck.com/card/teller-of-fairy-tails-15500",
+    "archetype": "Fairy Tail",
+    "image": "https://images.ygoprodeck.com/images/cards_small/4026187.jpg",
+    "points": 15
   },
   {
     "id": 91810826,
@@ -6360,7 +6999,7 @@
     "url": "https://ygoprodeck.com/card/tenpai-dragon-chundra-14277",
     "archetype": "Tenpai Dragon",
     "image": "https://images.ygoprodeck.com/images/cards_small/91810826.jpg",
-    "points": 50
+    "points": 51
   },
   {
     "id": 23657016,
@@ -6396,7 +7035,7 @@
     "url": "https://ygoprodeck.com/card/that-grass-looks-greener-961",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/11110587.jpg",
-    "points": 50
+    "points": 33
   },
   {
     "id": 49299410,
@@ -6405,6 +7044,15 @@
     "url": "https://ygoprodeck.com/card/the-black-goat-laughs-14171",
     "archetype": "Toy",
     "image": "https://images.ygoprodeck.com/images/cards_small/49299410.jpg",
+    "points": 7
+  },
+  {
+    "id": 9362643,
+    "name": "The Bright Lights of Raise Moon",
+    "type": "trap",
+    "url": "https://ygoprodeck.com/card/the-bright-lights-of-raise-moon-15886",
+    "archetype": "Raise Moon",
+    "image": "https://images.ygoprodeck.com/images/cards_small/9362643.jpg",
     "points": 10
   },
   {
@@ -6415,6 +7063,15 @@
     "archetype": "Bystial",
     "image": "https://images.ygoprodeck.com/images/cards_small/32731036.jpg",
     "points": 30
+  },
+  {
+    "id": 7894706,
+    "name": "The Chaotic Phantasmal Sacred Beasts",
+    "type": "fusion",
+    "url": "https://ygoprodeck.com/card/the-chaotic-phantasmal-sacred-beasts-15597",
+    "archetype": "Phantasm",
+    "image": "https://images.ygoprodeck.com/images/cards_small/7894706.jpg",
+    "points": 21
   },
   {
     "id": 67809530,
@@ -6432,7 +7089,7 @@
     "url": "https://ygoprodeck.com/card/the-dragon-that-devours-the-dogma-15382",
     "archetype": "Albaz Dragon",
     "image": "https://images.ygoprodeck.com/images/cards_small/76666602.jpg",
-    "points": 5
+    "points": 51
   },
   {
     "id": 30271097,
@@ -6441,7 +7098,7 @@
     "url": "https://ygoprodeck.com/card/the-fallen-the-virtuous-15383",
     "archetype": "Branded",
     "image": "https://images.ygoprodeck.com/images/cards_small/30271097.jpg",
-    "points": 40
+    "points": 22
   },
   {
     "id": 42829885,
@@ -6468,7 +7125,16 @@
     "url": "https://ygoprodeck.com/card/the-gaze-of-timaeus-15110",
     "archetype": "Timaeus",
     "image": "https://images.ygoprodeck.com/images/cards_small/22283204.jpg",
-    "points": 1
+    "points": 11
+  },
+  {
+    "id": 24203749,
+    "name": "The Great Gallant Bandit",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/the-great-gallant-bandit-15820",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/24203749.jpg",
+    "points": 20
   },
   {
     "id": 86099788,
@@ -6486,7 +7152,7 @@
     "url": "https://ygoprodeck.com/card/the-melody-of-awakening-dragon-4171",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/48800175.jpg",
-    "points": 25
+    "points": 18
   },
   {
     "id": 48716527,
@@ -6498,13 +7164,13 @@
     "points": 50
   },
   {
-    "id": 62709239,
-    "name": "The Phantom Knights of Break Sword",
+    "id": 78449284,
+    "name": "The Phantom Knights of Malevolent Scythe",
     "type": "xyz",
-    "url": "https://ygoprodeck.com/card/the-phantom-knights-of-break-sword-5297",
+    "url": "https://ygoprodeck.com/card/the-phantom-knights-of-malevolent-scythe-15615",
     "archetype": "Phantom Knights",
-    "image": "https://images.ygoprodeck.com/images/cards_small/62709239.jpg",
-    "points": 1
+    "image": "https://images.ygoprodeck.com/images/cards_small/78449284.jpg",
+    "points": 10
   },
   {
     "id": 3298689,
@@ -6514,6 +7180,24 @@
     "archetype": "Phantom Knights",
     "image": "https://images.ygoprodeck.com/images/cards_small/3298689.jpg",
     "points": 1
+  },
+  {
+    "id": 62104532,
+    "name": "The Phantom Knights' Rank-Up-Magic Requiem",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/the-phantom-knights-rank-up-magic-requiem-15613",
+    "archetype": "Phantom Knights",
+    "image": "https://images.ygoprodeck.com/images/cards_small/62104532.jpg",
+    "points": 1
+  },
+  {
+    "id": 74405783,
+    "name": "The Three Champions of Swordsoul",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/the-three-brave-swordsouls-15384",
+    "archetype": "Swordsoul",
+    "image": "https://images.ygoprodeck.com/images/cards_small/74405783.jpg",
+    "points": 10
   },
   {
     "id": 88071625,
@@ -6549,7 +7233,7 @@
     "url": "https://ygoprodeck.com/card/the-zombie-vampire-12679",
     "archetype": "Vampire",
     "image": "https://images.ygoprodeck.com/images/cards_small/73082255.jpg",
-    "points": 50
+    "points": 33
   },
   {
     "id": 85687952,
@@ -6561,13 +7245,31 @@
     "points": 0
   },
   {
-    "id": 48739627,
+    "id": 74733322,
     "name": "Theorealize",
     "type": "spell",
     "url": "https://ygoprodeck.com/card/theorealize-15051",
     "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/48739627.jpg",
-    "points": 5
+    "image": "https://images.ygoprodeck.com/images/cards_small/74733322.jpg",
+    "points": 7
+  },
+  {
+    "id": 36709484,
+    "name": "Theorealize Past Lull",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/theorealize-past-lull-15671",
+    "archetype": "Theorealize",
+    "image": "https://images.ygoprodeck.com/images/cards_small/36709484.jpg",
+    "points": 7
+  },
+  {
+    "id": 90875418,
+    "name": "Theorealized Medius",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/theorealized-medius-15838",
+    "archetype": "Medius",
+    "image": "https://images.ygoprodeck.com/images/cards_small/90875418.jpg",
+    "points": 80
   },
   {
     "id": 24207889,
@@ -6594,7 +7296,7 @@
     "url": "https://ygoprodeck.com/card/thunder-dragon-colossus-9590",
     "archetype": "Thunder Dragon",
     "image": "https://images.ygoprodeck.com/images/cards_small/15291624.jpg",
-    "points": 67
+    "points": 100
   },
   {
     "id": 71564252,
@@ -6621,16 +7323,7 @@
     "url": "https://ygoprodeck.com/card/thunderclap-monk-9855",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/66722103.jpg",
-    "points": 9
-  },
-  {
-    "id": 26400609,
-    "name": "Tidal, Dragon Ruler of Waterfalls",
-    "type": "effect",
-    "url": "https://ygoprodeck.com/card/tidal-dragon-ruler-of-waterfalls-2268",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/26400609.jpg",
-    "points": 5
+    "points": 7
   },
   {
     "id": 19403423,
@@ -6711,7 +7404,7 @@
     "url": "https://ygoprodeck.com/card/transaction-rollback-13855",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/6351147.jpg",
-    "points": 7
+    "points": 11
   },
   {
     "id": 64697231,
@@ -6720,7 +7413,7 @@
     "url": "https://ygoprodeck.com/card/trap-dustshoot-5460",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/64697231.jpg",
-    "points": 94
+    "points": 50
   },
   {
     "id": 22377092,
@@ -6741,6 +7434,15 @@
     "points": 3
   },
   {
+    "id": 48805472,
+    "name": "Traptantalizing Tune",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/traptantalizing-tune-13595",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/48805472.jpg",
+    "points": 2
+  },
+  {
     "id": 6511113,
     "name": "Traptrix Rafflesia",
     "type": "xyz",
@@ -6748,15 +7450,6 @@
     "archetype": "Traptrix",
     "image": "https://images.ygoprodeck.com/images/cards_small/6511113.jpg",
     "points": 20
-  },
-  {
-    "id": 69299029,
-    "name": "Treasures of the Kings",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/treasures-of-the-kings-14967",
-    "archetype": "Temple of the Kings",
-    "image": "https://images.ygoprodeck.com/images/cards_small/69299029.jpg",
-    "points": 5
   },
   {
     "id": 19096726,
@@ -6768,13 +7461,22 @@
     "points": 5
   },
   {
+    "id": 89875646,
+    "name": "Triple Borrel Launch",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/triple-borrel-launch-15619",
+    "archetype": "Borrel",
+    "image": "https://images.ygoprodeck.com/images/cards_small/89875646.jpg",
+    "points": 15
+  },
+  {
     "id": 25311006,
     "name": "Triple Tactics Talent",
     "type": "spell",
     "url": "https://ygoprodeck.com/card/triple-tactics-talent-11112",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/25311006.jpg",
-    "points": 93
+    "points": 40
   },
   {
     "id": 35269904,
@@ -6783,7 +7485,25 @@
     "url": "https://ygoprodeck.com/card/triple-tactics-thrust-13534",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/35269904.jpg",
-    "points": 13
+    "points": 11
+  },
+  {
+    "id": 96205925,
+    "name": "Trirealm Rift Delectation",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/trirealm-rift-delectation-15915",
+    "archetype": "Trirealm Rift",
+    "image": "https://images.ygoprodeck.com/images/cards_small/96205925.jpg",
+    "points": 10
+  },
+  {
+    "id": 33700664,
+    "name": "Trirealm Rift Vilvortex",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/trirealm-rift-vilvortex-15879",
+    "archetype": "Trirealm Rift",
+    "image": "https://images.ygoprodeck.com/images/cards_small/33700664.jpg",
+    "points": 15
   },
   {
     "id": 52687916,
@@ -6792,7 +7512,7 @@
     "url": "https://ygoprodeck.com/card/trishula-dragon-of-the-ice-barrier-4488",
     "archetype": "Ice Barrier",
     "image": "https://images.ygoprodeck.com/images/cards_small/52687916.jpg",
-    "points": 13
+    "points": 11
   },
   {
     "id": 88581108,
@@ -6837,7 +7557,7 @@
     "url": "https://ygoprodeck.com/card/ultimate-slayer-13137",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/2263869.jpg",
-    "points": 1
+    "points": 0
   },
   {
     "id": 1686814,
@@ -6849,13 +7569,13 @@
     "points": 100
   },
   {
-    "id": 66399653,
-    "name": "Union Hangar",
-    "type": "spell",
-    "url": "https://ygoprodeck.com/card/union-hangar-5574",
-    "archetype": null,
-    "image": "https://images.ygoprodeck.com/images/cards_small/66399653.jpg",
-    "points": 5
+    "id": 31531914,
+    "name": "Unchained Oni of Shyma",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/unchained-oni-of-shyma-15741",
+    "archetype": "Unchained",
+    "image": "https://images.ygoprodeck.com/images/cards_small/31531914.jpg",
+    "points": 10
   },
   {
     "id": 70368879,
@@ -6874,6 +7594,15 @@
     "archetype": "Mikanko",
     "image": "https://images.ygoprodeck.com/images/cards_small/57566760.jpg",
     "points": 18
+  },
+  {
+    "id": 39053882,
+    "name": "V Umbral Horror",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/v-umbral-horror-15848",
+    "archetype": "Umbral Horror",
+    "image": "https://images.ygoprodeck.com/images/cards_small/39053882.jpg",
+    "points": 2
   },
   {
     "id": 40673853,
@@ -6918,7 +7647,7 @@
     "url": "https://ygoprodeck.com/card/vanquish-soul-hollie-sue-15038",
     "archetype": "Vanquish Soul",
     "image": "https://images.ygoprodeck.com/images/cards_small/93156774.jpg",
-    "points": 33
+    "points": 40
   },
   {
     "id": 9091064,
@@ -6927,7 +7656,7 @@
     "url": "https://ygoprodeck.com/card/vanquish-soul-jiaolong-14008",
     "archetype": "Vanquish Soul",
     "image": "https://images.ygoprodeck.com/images/cards_small/9091064.jpg",
-    "points": 11
+    "points": 7
   },
   {
     "id": 29302858,
@@ -6936,7 +7665,7 @@
     "url": "https://ygoprodeck.com/card/vanquish-soul-razen-13813",
     "archetype": "Vanquish Soul",
     "image": "https://images.ygoprodeck.com/images/cards_small/29302858.jpg",
-    "points": 11
+    "points": 7
   },
   {
     "id": 70636044,
@@ -6945,7 +7674,25 @@
     "url": "https://ygoprodeck.com/card/varudras-the-final-bringer-of-the-end-times-14359",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/70636044.jpg",
-    "points": 20
+    "points": 50
+  },
+  {
+    "id": 73664385,
+    "name": "Verre Magic - Lacrima of Light",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/verre-magic-lacrima-of-light-14858",
+    "archetype": "Magistus",
+    "image": "https://images.ygoprodeck.com/images/cards_small/73664385.jpg",
+    "points": 5
+  },
+  {
+    "id": 22623509,
+    "name": "Verre, the Maid of Endymion",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/verre-the-maid-of-endymion-15441",
+    "archetype": "Endymion",
+    "image": "https://images.ygoprodeck.com/images/cards_small/22623509.jpg",
+    "points": 5
   },
   {
     "id": 92519087,
@@ -6954,7 +7701,16 @@
     "url": "https://ygoprodeck.com/card/virtual-world-kyubi-shenshen-11280",
     "archetype": "Virtual World",
     "image": "https://images.ygoprodeck.com/images/cards_small/92519087.jpg",
-    "points": 20
+    "points": 10
+  },
+  {
+    "id": 61345801,
+    "name": "Void Unleashing",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/void-liberation-15396",
+    "archetype": "Void",
+    "image": "https://images.ygoprodeck.com/images/cards_small/61345801.jpg",
+    "points": 10
   },
   {
     "id": 2563463,
@@ -6972,16 +7728,16 @@
     "url": "https://ygoprodeck.com/card/wanted-seeker-of-sinful-spoils-14024",
     "archetype": "Sinful Spoils",
     "image": "https://images.ygoprodeck.com/images/cards_small/80845034.jpg",
-    "points": 33
+    "points": 20
   },
   {
-    "id": 5380979,
-    "name": "Welcome Labrynth",
-    "type": "trap",
-    "url": "https://ygoprodeck.com/card/welcome-labrynth-13121",
-    "archetype": "Labrynth",
-    "image": "https://images.ygoprodeck.com/images/cards_small/5380979.jpg",
-    "points": 15
+    "id": 85523502,
+    "name": "Whisker Blitzclique",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/whisker-blitzclique-15608",
+    "archetype": "Blitzclique",
+    "image": "https://images.ygoprodeck.com/images/cards_small/85523502.jpg",
+    "points": 20
   },
   {
     "id": 81122844,
@@ -7002,13 +7758,22 @@
     "points": 86
   },
   {
+    "id": 40237839,
+    "name": "Winged Kuriboh Sabatiel LV10",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/winged-kuriboh-sabatiel-lv10-15577",
+    "archetype": "Kuriboh",
+    "image": "https://images.ygoprodeck.com/images/cards_small/40237839.jpg",
+    "points": 5
+  },
+  {
     "id": 80326401,
     "name": "Wishes for Eyes of Blue",
     "type": "spell",
     "url": "https://ygoprodeck.com/card/wishes-for-eyes-of-blue-14647",
     "archetype": "with Eyes of Blue",
     "image": "https://images.ygoprodeck.com/images/cards_small/80326401.jpg",
-    "points": 33
+    "points": 18
   },
   {
     "id": 4398189,
@@ -7020,6 +7785,60 @@
     "points": 33
   },
   {
+    "id": 6958567,
+    "name": "Witchcrafter Celebration",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/witchcrafter-celebration-15689",
+    "archetype": "Witchcrafter",
+    "image": "https://images.ygoprodeck.com/images/cards_small/6958567.jpg",
+    "points": 5
+  },
+  {
+    "id": 69748261,
+    "name": "Witchcrafter Distortion",
+    "type": "trap",
+    "url": "https://ygoprodeck.com/card/witchcrafter-distortion-15690",
+    "archetype": "Witchcrafter",
+    "image": "https://images.ygoprodeck.com/images/cards_small/69748261.jpg",
+    "points": 7
+  },
+  {
+    "id": 6071005,
+    "name": "Witchcrafter Marka",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/witchcrafter-marka-15733",
+    "archetype": "Witchcrafter",
+    "image": "https://images.ygoprodeck.com/images/cards_small/6071005.jpg",
+    "points": 10
+  },
+  {
+    "id": 69964858,
+    "name": "Witchcrafter Pupils",
+    "type": "fusion",
+    "url": "https://ygoprodeck.com/card/witchcrafter-pupils-15734",
+    "archetype": "Witchcrafter",
+    "image": "https://images.ygoprodeck.com/images/cards_small/69964858.jpg",
+    "points": 15
+  },
+  {
+    "id": 32353566,
+    "name": "Witchcrafter Walpurgis",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/witchcrafter-walpurgis-15692",
+    "archetype": "Witchcrafter",
+    "image": "https://images.ygoprodeck.com/images/cards_small/32353566.jpg",
+    "points": 8
+  },
+  {
+    "id": 54577949,
+    "name": "Witness of the Ancient",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/witness-of-the-ancient-15806",
+    "archetype": null,
+    "image": "https://images.ygoprodeck.com/images/cards_small/54577949.jpg",
+    "points": 33
+  },
+  {
     "id": 14604710,
     "name": "World Legacy Monstrosity",
     "type": "spell",
@@ -7027,6 +7846,24 @@
     "archetype": "World Legacy",
     "image": "https://images.ygoprodeck.com/images/cards_small/14604710.jpg",
     "points": 1
+  },
+  {
+    "id": 52352005,
+    "name": "XX-Saber Gottoms",
+    "type": "synchro",
+    "url": "https://ygoprodeck.com/card/xx-saber-gottoms-4462",
+    "archetype": "X-Saber",
+    "image": "https://images.ygoprodeck.com/images/cards_small/52352005.jpg",
+    "points": 100
+  },
+  {
+    "id": 1710647,
+    "name": "Yoa the Plague Ashtra",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/yoa-the-plague-ashtra-15790",
+    "archetype": "Ashtra",
+    "image": "https://images.ygoprodeck.com/images/cards_small/1710647.jpg",
+    "points": 3
   },
   {
     "id": 87602890,
@@ -7044,7 +7881,52 @@
     "url": "https://ygoprodeck.com/card/zalen-the-shackled-dragon-15350",
     "archetype": null,
     "image": "https://images.ygoprodeck.com/images/cards_small/4891376.jpg",
-    "points": 12
+    "points": 13
+  },
+  {
+    "id": 12555008,
+    "name": "Zenet Cataract",
+    "type": "trap",
+    "url": "https://ygoprodeck.com/card/zenet-cataract-15853",
+    "archetype": "Zenet",
+    "image": "https://images.ygoprodeck.com/images/cards_small/12555008.jpg",
+    "points": 20
+  },
+  {
+    "id": 72278590,
+    "name": "Zenet Per Aarkh",
+    "type": "spell",
+    "url": "https://ygoprodeck.com/card/zenet-per-aarkh-15857",
+    "archetype": "Zenet",
+    "image": "https://images.ygoprodeck.com/images/cards_small/72278590.jpg",
+    "points": 5
+  },
+  {
+    "id": 10007434,
+    "name": "Zenet Revelator Amenhotep",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/zenet-revelator-amenhotep-15860",
+    "archetype": "Zenet",
+    "image": "https://images.ygoprodeck.com/images/cards_small/10007434.jpg",
+    "points": 3
+  },
+  {
+    "id": 84512726,
+    "name": "Zenet Revelator Nefertari",
+    "type": "effect",
+    "url": "https://ygoprodeck.com/card/zenet-revelator-nefertari-15861",
+    "archetype": "Zenet",
+    "image": "https://images.ygoprodeck.com/images/cards_small/84512726.jpg",
+    "points": 3
+  },
+  {
+    "id": 47095439,
+    "name": "Zenet-Nakhte Sphinx",
+    "type": "ritual",
+    "url": "https://ygoprodeck.com/card/zenet-nakhte-sphinx-15859",
+    "archetype": "Zenet",
+    "image": "https://images.ygoprodeck.com/images/cards_small/47095439.jpg",
+    "points": 20
   },
   {
     "id": 46060017,
@@ -7053,7 +7935,7 @@
     "url": "https://ygoprodeck.com/card/zoodiac-barrage-3926",
     "archetype": "Zoodiac",
     "image": "https://images.ygoprodeck.com/images/cards_small/46060017.jpg",
-    "points": 33
+    "points": 25
   },
   {
     "id": 85115440,
@@ -7062,16 +7944,7 @@
     "url": "https://ygoprodeck.com/card/zoodiac-broadbull-8349",
     "archetype": "Zoodiac",
     "image": "https://images.ygoprodeck.com/images/cards_small/85115440.jpg",
-    "points": 66
-  },
-  {
-    "id": 48905153,
-    "name": "Zoodiac Drident",
-    "type": "xyz",
-    "url": "https://ygoprodeck.com/card/zoodiac-drident-4173",
-    "archetype": "Zoodiac",
-    "image": "https://images.ygoprodeck.com/images/cards_small/48905153.jpg",
-    "points": 20
+    "points": 40
   },
   {
     "id": 78872731,
@@ -7081,5 +7954,14 @@
     "archetype": "Zoodiac",
     "image": "https://images.ygoprodeck.com/images/cards_small/78872731.jpg",
     "points": 50
+  },
+  {
+    "id": 37260677,
+    "name": "Zoroa, the Magistus Verethragna",
+    "type": "fusion",
+    "url": "https://ygoprodeck.com/card/zoroa-the-magistus-verethragna-14860",
+    "archetype": "Magistus",
+    "image": "https://images.ygoprodeck.com/images/cards_small/37260677.jpg",
+    "points": 11
   }
 ]
