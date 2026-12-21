@@ -14,32 +14,11 @@ body {
   justify-content: center;
 }
 
-#root {
-  width: 100%;
-}
-
-.container {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 20px;
-  max-width: 1400px;
-  margin: auto;
-}
-
 h1 {
   font-size: 2.2rem;
   margin-bottom: 20px;
   text-align: center;
   color: #fff;
-}
-
-.controls {
-  width: 83%;
-  margin: 20px 0;
-  text-align: center;
-  display: flex;
-  justify-content: space-evenly;
 }
 
 button {
@@ -53,9 +32,75 @@ button {
   transition: background 0.2s, transform 0.2s;
 }
 
+#root {
+  width: 100%;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.githubLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #aaa;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.githubLink:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.controls {
+  width: 83%;
+  margin: 20px 0;
+  text-align: center;
+  display: flex;
+  justify-content: space-evenly;
+}
+
 button:hover {
   background: #1C1C1C;
   transform: scale(1.05);
+}
+
+.searchContainer {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.searchInput {
+  padding: 16px;
+  border-radius: 6px;
+}
+
+.clearSearch {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #888;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 0;
+  line-height: 1;
+}
+
+.clearSearch:hover {
+  color: white;
+  background: transparent;
+  transform: translateY(-50%);
 }
 
 .grid {
@@ -77,6 +122,12 @@ button:hover {
   text-align: center;
   padding: 5px;
   transition: transform 0.2s;
+  cursor: pointer;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+  border: none;
+  background: inherit;
 }
 
 .card:hover {
@@ -105,25 +156,4 @@ button:hover {
   font-size: 1.5rem;
   color: #ccc;
   margin: auto auto 0px auto;
-}
-
-.changelog {
-  margin-top: 40px;
-  border-top: 1px solid #ccc;
-  padding-top: 20px;
-}
-
-.changelog h2 {
-  font-size: 1.5rem;
-  margin-bottom: 10px;
-}
-
-.changelog-entry h3 {
-  font-size: 1.2rem;
-  margin-bottom: 5px;
-}
-
-.changelog-entry ul {
-  margin: 0;
-  padding-left: 20px;
 }

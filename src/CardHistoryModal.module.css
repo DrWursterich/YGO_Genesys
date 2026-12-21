@@ -1,0 +1,94 @@
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.modal {
+  position: relative;
+  background: #222;
+  color: white;
+  border-radius: 12px;
+  padding: 28px;
+  width: 100%;
+  max-width: 700px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modalClose {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  border: none;
+  background: none;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.modalCardInfo {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.modalCardInfo img {
+  width: 120px;
+  height: auto;
+}
+
+.modalCardInfo h2 {
+  margin-top: 0;
+}
+
+.externalLink {
+  display: inline-block;
+  margin-top: 10px;
+  color: #aaaaff;
+  text-decoration: none;
+}
+
+.externalLink:hover {
+  text-decoration: underline;
+}
+
+.historyChart {
+  width: 100%;
+  margin: 20px 0 30px;
+}
+
+.historyChanges {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.historyChange {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+}
+
+@media (max-width: 500px) {
+  .modalCardInfo {
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .modalCardInfo img {
+    width: 90px;
+  }
+
+  .modal {
+    padding: 20px;
+  }
+}
